@@ -1,5 +1,5 @@
 {
-"source": "bundled fallback list (refreshed automatically from Wikipedia on each run)",
+"source": "last successful scan",
 "updated": "2026-11-27",
 "members": [
 {
@@ -17,8 +17,8 @@
 "sector": "Information Technology",
 "industry": "Technology Hardware, Storage & Peripherals",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -36,8 +36,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Hotels, Resorts & Cruise Lines",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -73,8 +73,8 @@
 "sector": "Information Technology",
 "industry": "Application Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -83,8 +83,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -102,8 +102,8 @@
 "sector": "Industrials",
 "industry": "Human Resource & Employment Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -112,8 +112,8 @@
 "sector": "Information Technology",
 "industry": "Application Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -131,8 +131,8 @@
 "sector": "Utilities",
 "industry": "Electric Utilities",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -231,8 +231,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductor Materials & Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -250,8 +250,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -269,8 +269,8 @@
 "sector": "Health Care",
 "industry": "Biotechnology",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -297,8 +297,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Broadline Retail",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -370,8 +370,8 @@
 "sector": "Communication Services",
 "industry": "Advertising",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -434,8 +434,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -462,8 +462,8 @@
 "sector": "Industrials",
 "industry": "Aerospace & Defense",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -589,8 +589,8 @@
 "sector": "Health Care",
 "industry": "Biotechnology",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -599,8 +599,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Hotels, Resorts & Cruise Lines",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -609,8 +609,8 @@
 "sector": "Energy",
 "industry": "Oil & Gas Equipment & Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -768,9 +768,9 @@
 },
 {
 "symbol": "CCEP",
-"name": "CCEP",
-"sector": "",
-"industry": "",
+"name": "Coca-Cola Europacific Partners ",
+"sector": "Consumer Staples",
+"industry": "Beverages - Non-Alcoholic",
 "index": [
 "NDX"
 ]
@@ -799,8 +799,8 @@
 "sector": "Information Technology",
 "industry": "Application Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -809,8 +809,8 @@
 "sector": "Information Technology",
 "industry": "Technology Distributors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -819,8 +819,8 @@
 "sector": "Utilities",
 "industry": "Electric Utilities",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -865,8 +865,8 @@
 "sector": "Communication Services",
 "industry": "Cable & Satellite",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -920,8 +920,8 @@
 "sector": "Communication Services",
 "industry": "Cable & Satellite",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1038,8 +1038,8 @@
 "sector": "Consumer Staples",
 "industry": "Consumer Staples Merchandise Retail",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1057,8 +1057,8 @@
 "sector": "Industrials",
 "industry": "Diversified Support Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1103,8 +1103,8 @@
 "sector": "Information Technology",
 "industry": "Systems Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1113,8 +1113,8 @@
 "sector": "Information Technology",
 "industry": "Communications Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1123,8 +1123,8 @@
 "sector": "Real Estate",
 "industry": "Real Estate Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1133,8 +1133,8 @@
 "sector": "Industrials",
 "industry": "Rail Transportation",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1143,8 +1143,8 @@
 "sector": "Industrials",
 "industry": "Diversified Support Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1153,8 +1153,8 @@
 "sector": "Information Technology",
 "industry": "IT Consulting & Other Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1208,8 +1208,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Specialized Consumer Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1227,8 +1227,8 @@
 "sector": "Information Technology",
 "industry": "Application Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1408,8 +1408,8 @@
 "sector": "Health Care",
 "industry": "Health Care Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1616,8 +1616,8 @@
 "sector": "Utilities",
 "industry": "Electric Utilities",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1671,8 +1671,8 @@
 "sector": "Energy",
 "industry": "Oil & Gas Exploration & Production",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1681,8 +1681,8 @@
 "sector": "Industrials",
 "industry": "Trading Companies & Distributors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1844,8 +1844,8 @@
 "sector": "Information Technology",
 "industry": "Systems Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1890,8 +1890,8 @@
 "sector": "Health Care",
 "industry": "Health Care Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1927,8 +1927,8 @@
 "sector": "Health Care",
 "industry": "Biotechnology",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1982,8 +1982,8 @@
 "sector": "Communication Services",
 "industry": "Interactive Media & Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -1992,8 +1992,8 @@
 "sector": "Communication Services",
 "industry": "Interactive Media & Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2119,8 +2119,8 @@
 "sector": "Industrials",
 "industry": "Industrial Conglomerates",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2255,8 +2255,8 @@
 "sector": "Health Care",
 "industry": "Health Care Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2301,8 +2301,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2311,8 +2311,8 @@
 "sector": "Information Technology",
 "industry": "Application Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2366,8 +2366,8 @@
 "sector": "Health Care",
 "industry": "Health Care Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2466,8 +2466,8 @@
 "sector": "Consumer Staples",
 "industry": "Soft Drinks & Non-alcoholic Beverages",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2494,8 +2494,8 @@
 "sector": "Consumer Staples",
 "industry": "Packaged Foods & Meats",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2522,8 +2522,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductor Materials & Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2622,8 +2622,8 @@
 "sector": "Materials",
 "industry": "Industrial Gases",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2677,8 +2677,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductor Materials & Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2687,8 +2687,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Apparel, Accessories & Luxury Goods",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2751,8 +2751,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Hotels, Resorts & Cruise Lines",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2779,8 +2779,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2816,8 +2816,8 @@
 "sector": "Consumer Staples",
 "industry": "Packaged Foods & Meats",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2853,8 +2853,8 @@
 "sector": "Communication Services",
 "industry": "Interactive Media & Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2899,8 +2899,8 @@
 "sector": "Consumer Staples",
 "industry": "Soft Drinks & Non-alcoholic Beverages",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2972,8 +2972,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -2987,7 +2987,7 @@
 },
 {
 "symbol": "MSCI",
-"name": "MSCI",
+"name": "MSCI Inc.",
 "sector": "Financials",
 "industry": "Financial Exchanges & Data",
 "index": [
@@ -3000,8 +3000,8 @@
 "sector": "Information Technology",
 "industry": "Systems Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3046,8 +3046,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3101,8 +3101,8 @@
 "sector": "Communication Services",
 "industry": "Movies & Entertainment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3192,8 +3192,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3229,8 +3229,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3248,8 +3248,8 @@
 "sector": "Industrials",
 "industry": "Cargo Ground Transportation",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3285,8 +3285,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3304,8 +3304,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Automotive Retail",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3341,8 +3341,8 @@
 "sector": "Information Technology",
 "industry": "Systems Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3351,8 +3351,8 @@
 "sector": "Industrials",
 "industry": "Human Resource & Employment Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3361,8 +3361,8 @@
 "sector": "Industrials",
 "industry": "Construction Machinery & Heavy Transportation Equipment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3398,8 +3398,8 @@
 "sector": "Consumer Staples",
 "industry": "Soft Drinks & Non-alcoholic Beverages",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3480,8 +3480,8 @@
 "sector": "Information Technology",
 "industry": "Application Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3598,8 +3598,8 @@
 "sector": "Financials",
 "industry": "Transaction & Payment Processing Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3617,8 +3617,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3654,8 +3654,8 @@
 "sector": "Health Care",
 "industry": "Biotechnology",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3718,8 +3718,8 @@
 "sector": "Information Technology",
 "industry": "Electronic Equipment & Instruments",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3728,8 +3728,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Apparel Retail",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3774,8 +3774,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Restaurants",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -3865,8 +3865,8 @@
 "sector": "Information Technology",
 "industry": "Application Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4042,9 +4042,9 @@
 },
 {
 "symbol": "TEAM",
-"name": "TEAM",
-"sector": "",
-"industry": "",
+"name": "Atlassian Corporation",
+"sector": "Information Technology",
+"industry": "Software - Application",
 "index": [
 "NDX"
 ]
@@ -4127,8 +4127,8 @@
 "sector": "Communication Services",
 "industry": "Wireless Telecommunication Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4160,9 +4160,9 @@
 },
 {
 "symbol": "TRI",
-"name": "TRI",
-"sector": "",
-"industry": "",
+"name": "Thomson Reuters Corp",
+"sector": "Industrials",
+"industry": "Specialty Business Services",
 "index": [
 "NDX"
 ]
@@ -4209,8 +4209,8 @@
 "sector": "Consumer Discretionary",
 "industry": "Automobile Manufacturers",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4246,8 +4246,8 @@
 "sector": "Communication Services",
 "industry": "Interactive Home Entertainment",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4265,8 +4265,8 @@
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4446,8 +4446,8 @@
 "sector": "Industrials",
 "industry": "Research & Consulting Services",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4474,8 +4474,8 @@
 "sector": "Health Care",
 "industry": "Biotechnology",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4556,8 +4556,8 @@
 "sector": "Information Technology",
 "industry": "Application Software",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4683,8 +4683,8 @@
 "sector": "Utilities",
 "industry": "Multi-Utilities",
 "index": [
-"SP500",
-"NDX"
+"NDX",
+"SP500"
 ]
 },
 {
@@ -4743,9 +4743,9 @@
 },
 {
 "symbol": "ZS",
-"name": "ZS",
-"sector": "",
-"industry": "",
+"name": "Zscaler, Inc.",
+"sector": "Information Technology",
+"industry": "Software - Infrastructure",
 "index": [
 "NDX"
 ]
