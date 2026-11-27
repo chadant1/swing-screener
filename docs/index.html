@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swing Screener</title>
+<meta name="description" content="Nightly swing-trade screener for S&P 500 and Nasdaq-100 stocks: market regime, sector leadership, stage-2 trend, relative strength, fundamentals and base/pullback setups.">
+<meta name="theme-color" content="#0b0f14">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Swing Screener">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="icons/icon-192.png" alt="" width="28" height="28">
+    <div>
+      <h1>Swing Screener</h1>
+      <p id="asof" class="muted small">Loading…</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button id="btn-refresh" class="icon-btn" title="Reload latest scan" aria-label="Reload latest scan">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+    </button>
+    <button id="btn-settings" class="icon-btn" title="Settings & method" aria-label="Settings and method">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M19.14 12.94a7.5 7.5 0 0 0 0-1.88l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54A.5.5 0 0 0 13.9 2h-3.8a.5.5 0 0 0-.49.42l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.5.5 0 0 0-.6.22L2.72 8.48a.5.5 0 0 0 .12.64l2.03 1.58a7.5 7.5 0 0 0 0 1.88l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.13.22.39.3.6.22l2.39-.96c.49.38 1.03.7 1.62.94l.36 2.54c.05.24.25.42.49.42h3.8c.24 0 .45-.18.49-.42l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
+    </button>
+  </div>
+</header>
+
+<div id="banner-sample" class="notice warn" hidden>Showing <b>sample data</b> (invented tickers). Real results appear after the first nightly scan runs on GitHub.</div>
+<div id="banner-stale" class="notice warn" hidden></div>
+<div id="banner-error" class="notice bad" hidden></div>
+
+<main>
+  <section id="market" class="panel market" aria-live="polite"></section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="buy" class="active">Buy now <span class="count" id="n-buy"></span></button>
+    <button role="tab" data-tab="watch">Watchlist <span class="count" id="n-watch"></span></button>
+    <button role="tab" data-tab="ranked">Ranked <span class="count" id="n-ranked"></span></button>
+    <button role="tab" data-tab="saved">★ Saved <span class="count" id="n-saved"></span></button>
+    <button role="tab" data-tab="sectors">Sectors</button>
+  </nav>
+
+  <section id="filters" class="filters">
+    <input id="f-q" type="search" placeholder="Search ticker or name" autocomplete="off" aria-label="Search">
+    <div class="chips" id="f-grades" aria-label="Grades">
+      <button data-g="A+" class="chip on">A+</button>
+      <button data-g="A" class="chip on">A</button>
+      <button data-g="B" class="chip on">B</button>
+      <button data-g="C" class="chip on">C</button>
+      <button data-g="D" class="chip">D</button>
+    </div>
+    <label class="field">Min RS <input id="f-rs" type="number" min="0" max="99" step="5" value="0"></label>
+    <label class="toggle"><input id="f-earn" type="checkbox" checked> Hide earnings ≤ 10d</label>
+    <select id="f-sort" aria-label="Sort by">
+      <option value="score">Sort: Score</option>
+      <option value="rs">Sort: RS rating</option>
+      <option value="risk">Sort: Lowest risk</option>
+      <option value="off">Sort: Closest to high</option>
+      <option value="sym">Sort: Ticker</option>
+    </select>
+  </section>
+
+  <p id="tab-hint" class="muted small hint"></p>
+  <section id="list" class="list"></section>
+  <section id="sectors" class="panel" hidden></section>
+</main>
+
+<footer class="muted small foot">
+  Educational tool, not financial advice. Data from Yahoo Finance via an automated nightly scan; it may be delayed or wrong. Always check the chart yourself before trading.
+  <span id="run-link"></span>
+</footer>
+
+<!-- Stock detail -->
+<dialog id="detail" class="sheet" aria-label="Stock detail">
+  <div class="sheet-inner" id="detail-body"></div>
+</dialog>
+
+<!-- Settings -->
+<dialog id="settings" class="sheet" aria-label="Settings">
+  <div class="sheet-inner">
+    <div class="sheet-head">
+      <h2>Settings & method</h2>
+      <button class="icon-btn close" data-close aria-label="Close">✕</button>
+    </div>
+    <h3>Position sizing</h3>
+    <div class="grid3">
+      <label class="field col">Account size ($)<input id="s-account" type="number" min="0" step="1000"></label>
+      <label class="field col">Risk per trade (%)<input id="s-risk" type="number" min="0.1" max="5" step="0.25"></label>
+      <label class="field col">Max position (% of account)<input id="s-maxpos" type="number" min="1" max="100" step="5"></label>
+    </div>
+    <p class="muted small">Saved on this device only. Shares = (account × risk%) ÷ (entry − stop), capped by max position size.</p>
+
+    <h3>How a stock earns an A+</h3>
+    <ol class="method">
+      <li><b>Market</b> — S&P 500 &amp; Nasdaq 100 above rising 50/200-day averages, healthy breadth, few distribution days, VIX falling (8+ of 10 checks = confirmed uptrend).</li>
+      <li><b>Group</b> — sector ETF ranks in the top 4 of 11 by relative strength, or the stock's industry has a median RS ≥ 75.</li>
+      <li><b>Stage 2 trend</b> — price above the 50, 150 and 200-day; 50 &gt; 150 &gt; 200; 200-day rising for a month; ≥ 30% above the 52-week low and within 25% of the high; RS ≥ 70.</li>
+      <li><b>Leadership</b> — RS rating ≥ 80 (weighted 3/6/9/12-month performance vs. the universe) and the RS line vs. the S&amp;P 500 within 3% of its high.</li>
+      <li><b>Fundamentals</b> — latest-quarter EPS up ≥ 20% and revenue up ≥ 10% year over year (bonus for acceleration and a recent power gap).</li>
+      <li><b>Setup</b> — a breakout from a sound base (≤ 35% deep) on ≥ 1.4× average volume and ≤ 5% past the pivot, or a reversal off a rising 21-day EMA / 50-day SMA — with a logical stop ≤ 8% away.</li>
+      <li><b>Earnings</b> — no report due in the next 10 days.</li>
+    </ol>
+    <p class="muted small">Grades: <b>A+</b> = all seven pass. <b>A</b> = score ≥ 75 and in a Stage 2 uptrend. <b>B</b> ≥ 60, <b>C</b> ≥ 45. The 0–100 score weights market 15, group 10, trend 21, RS 15, fundamentals 14, setup 25, minus penalties (earnings soon, extended &gt; 25% above the 50-day, thin trading).</p>
+    <p class="muted small">Even A+ setups fail often. The edge comes from cutting losses quickly at the stop and letting winners run. Not financial advice.</p>
+  </div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
