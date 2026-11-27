@@ -29,7 +29,11 @@ def _yahoo(sym: str) -> str:
 
 def _tables(url: str) -> list[pd.DataFrame]:
     html = requests.get(url, headers=UA, timeout=30).text
-    return pd.read_html(io.StringIO(html))
+    tables = pd.read_html(io.StringIO(html))
+    for t in tables:  # flatten multi-row headers
+        if isinstance(t.columns, pd.MultiIndex):
+            t.columns = [str(c[-1]) for c in t.columns]
+    return tables
 
 
 def _pick(df: pd.DataFrame, *names: str):
@@ -62,6 +66,7 @@ def _sp500() -> list[dict]:
         for t in _tables(SP500_WIKI):
             if _pick(t, "Symbol") and _pick(t, "GICS Sector") and len(t) > 400:
                 return _from_table(t, "SP500")
+        print("[universe] S&P 500 table not found on Wikipedia")
     except Exception as e:  # noqa: BLE001
         print(f"[universe] Wikipedia S&P 500 failed: {e}")
     try:
@@ -74,9 +79,12 @@ def _sp500() -> list[dict]:
 
 def _ndx() -> list[dict]:
     try:
-        for t in _tables(NDX_WIKI):
-            if _pick(t, "Ticker", "Symbol") and 90 <= len(t) <= 110:
+        tables = _tables(NDX_WIKI)
+        for t in tables:
+            if _pick(t, "Ticker", "Symbol") and 90 <= len(t) <= 130:
                 return _from_table(t, "NDX")
+        print("[universe] Nasdaq-100 table not found; tables seen:",
+              [(len(t), [str(c) for c in t.columns][:5]) for t in tables])
     except Exception as e:  # noqa: BLE001
         print(f"[universe] Wikipedia Nasdaq-100 failed: {e}")
     return []
