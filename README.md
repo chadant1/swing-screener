@@ -61,7 +61,7 @@ python -m http.server -d docs 8000   # then open http://localhost:8000
 
 - **Thresholds and scoring:** `score_stock()` and `market_regime()` in `scanner/scan.py`.
 - **Setup detection** (base, pivot, pullback rules): `scanner/analysis.py`.
-- **Universe:** `scanner/universe.py`. The ticker list refreshes from Wikipedia on each run, with a cached fallback.
+- **Universe:** `scanner/universe.py`. The S&P 500 list refreshes from Wikipedia on each run. Wikipedia no longer has a Nasdaq-100 member table, so that list comes from `scanner/universe_cache.json`. Edit that file when the index changes (it rebalances each December).
 - **Schedule:** the `cron` line in `.github/workflows/scan.yml`.
 
 ## Limitations
