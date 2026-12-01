@@ -2451,5 +2451,83 @@
 "industry": "Software - Infrastructure",
 "name": "Zscaler, Inc.",
 "next_earnings": null
+},
+"APH": {
+"fetched": "2026-12-01",
+"eps_g": 62.88659793814434,
+"eps_g_prev": null,
+"eps_last": 0.79,
+"rev_g": 81.04702405182026,
+"rev_g_prev": null,
+"rev_last": 10229700000.0,
+"sector": "Information Technology",
+"industry": "Electronic Components",
+"name": "Amphenol Corporation",
+"next_earnings": "2027-01-27"
+},
+"CCL": {
+"fetched": "2026-12-01",
+"eps_g": 5.26315789473683,
+"eps_g_prev": null,
+"eps_last": 1.4,
+"rev_g": 3.4588495032503372,
+"rev_g_prev": null,
+"rev_last": 8435000000.0,
+"sector": "Consumer Discretionary",
+"industry": "Travel Services",
+"name": "Carnival Corporation Ltd.",
+"next_earnings": "2026-12-18"
+},
+"IFF": {
+"fetched": "2026-12-01",
+"eps_g": -237.5,
+"eps_g_prev": null,
+"eps_last": -0.22,
+"rev_g": 3.9058319957196366,
+"rev_g_prev": null,
+"rev_last": 1942000000.0,
+"sector": "Materials",
+"industry": "Specialty Chemicals",
+"name": "International Flavors & Fragran",
+"next_earnings": "2027-02-10"
+},
+"ITW": {
+"fetched": "2026-12-01",
+"eps_g": 6.76156583629893,
+"eps_g_prev": null,
+"eps_last": 3.0,
+"rev_g": 4.360679970436069,
+"rev_g_prev": null,
+"rev_last": 4236000000.0,
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery",
+"name": "Illinois Tool Works Inc.",
+"next_earnings": "2027-02-02"
+},
+"MPWR": {
+"fetched": "2026-12-01",
+"eps_g": 47.32620320855613,
+"eps_g_prev": null,
+"eps_last": 5.51,
+"rev_g": 63.110166364613065,
+"rev_g_prev": null,
+"rev_last": 1202409000.0,
+"sector": "Information Technology",
+"industry": "Semiconductors",
+"name": "Monolithic Power Systems, Inc.",
+"next_earnings": "2027-02-04"
+},
+"TDY": {
+"fetched": "2026-12-01",
+"eps_g": 25.161290322580644,
+"eps_g_prev": null,
+"eps_last": 5.82,
+"rev_g": 9.44462487820721,
+"rev_g_prev": null,
+"rev_last": 1684900000.0,
+"sector": "Information Technology",
+"industry": "Scientific & Technical Instruments",
+"name": "Teledyne Technologies Incorpora",
+"next_earnings": "2027-01-20"
 }
 }
