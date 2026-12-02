@@ -1660,17 +1660,15 @@
 "next_earnings": "2027-02-01"
 },
 "OKTA": {
-"fetched": "2026-11-27",
-"eps_g": 75.67567567567568,
-"eps_g_prev": null,
-"eps_last": 0.65,
+"fetched": "2026-12-02",
 "rev_g": 10.576923076923077,
 "rev_g_prev": null,
 "rev_last": 805000000.0,
+"eps_g": 73.1,
 "sector": "Information Technology",
 "industry": "Software - Infrastructure",
 "name": "Okta, Inc.",
-"next_earnings": "2026-12-01"
+"next_earnings": "2027-03-03"
 },
 "OMC": {
 "fetched": "2026-11-27",
@@ -2529,5 +2527,104 @@
 "industry": "Scientific & Technical Instruments",
 "name": "Teledyne Technologies Incorpora",
 "next_earnings": "2027-01-20"
+},
+"D": {
+"fetched": "2026-12-02",
+"rev_g": 47.42782152230971,
+"rev_g_prev": null,
+"rev_last": 5617000000.0,
+"eps_g": 15.299999999999999,
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"name": "Dominion Energy, Inc.",
+"next_earnings": "2027-02-22"
+},
+"FDX": {
+"fetched": "2026-12-02",
+"rev_g": 2.7468081280345262,
+"rev_g_prev": null,
+"rev_last": 22855000000.0,
+"eps_g": -68.5,
+"sector": "Industrials",
+"industry": "Integrated Freight & Logistics",
+"name": "FedEx Corporation",
+"next_earnings": "2027-02-02"
+},
+"GNRC": {
+"fetched": "2026-12-02",
+"rev_g": 16.19109922977728,
+"rev_g_prev": null,
+"rev_last": 1294779000.0,
+"eps_g": 65.10000000000001,
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery",
+"name": "Generac Holdlings Inc.",
+"next_earnings": "2027-02-10"
+},
+"J": {
+"fetched": "2026-12-02",
+"rev_g": 34.45652833594127,
+"rev_g_prev": null,
+"rev_last": 4076410000.0,
+"eps_g": 35.4,
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"name": "Jacobs Solutions Inc.",
+"next_earnings": "2027-02-02"
+},
+"KMI": {
+"fetched": "2026-12-02",
+"rev_g": 9.286058851905452,
+"rev_g_prev": null,
+"rev_last": 4531000000.0,
+"eps_g": 21.7,
+"sector": "Energy",
+"industry": "Oil & Gas Midstream",
+"name": "Kinder Morgan, Inc.",
+"next_earnings": "2027-01-27"
+},
+"PLTR": {
+"fetched": "2026-12-02",
+"rev_g": 95.87051643733088,
+"rev_g_prev": null,
+"rev_last": 2313411000.0,
+"eps_g": 137.20000000000002,
+"sector": "Information Technology",
+"industry": "Software - Infrastructure",
+"name": "Palantir Technologies Inc.",
+"next_earnings": "2027-02-01"
+},
+"PWR": {
+"fetched": "2026-12-02",
+"rev_g": 57.439845962894395,
+"rev_g_prev": null,
+"rev_last": 12014877000.0,
+"eps_g": 104.69999999999999,
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"name": "Quanta Services, Inc.",
+"next_earnings": "2027-02-18"
+},
+"SPGI": {
+"fetched": "2026-12-02",
+"rev_g": 6.82544292767935,
+"rev_g_prev": null,
+"rev_last": 3678000000.0,
+"eps_g": 5.4,
+"sector": "Financials",
+"industry": "Financial Data & Stock Exchanges",
+"name": "S&P Global Inc.",
+"next_earnings": "2027-02-09"
+},
+"XYZ": {
+"fetched": "2026-12-02",
+"rev_g": 9.884084126907291,
+"rev_g_prev": null,
+"rev_last": 6719359000.0,
+"eps_g": 22.5,
+"sector": "Information Technology",
+"industry": "Software - Infrastructure",
+"name": "Block, Inc.",
+"next_earnings": "2027-03-01"
 }
 }
