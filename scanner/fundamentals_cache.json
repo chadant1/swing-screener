@@ -1,6 +1,6 @@
 {
 "A": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 8.474576271186448,
 "eps_g_prev": null,
 "eps_last": 1.28,
@@ -10,10 +10,10 @@
 "sector": "Health Care",
 "industry": "Diagnostics & Research",
 "name": "Agilent Technologies, Inc.",
-"next_earnings": null
+"next_earnings": "2027-02-24"
 },
 "AAPL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 28.6624203821656,
 "eps_g_prev": null,
 "eps_last": 2.02,
@@ -26,7 +26,7 @@
 "next_earnings": "2027-01-28"
 },
 "ABBV": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 2270.0,
 "eps_g_prev": null,
 "eps_last": 2.37,
@@ -39,7 +39,7 @@
 "next_earnings": "2027-02-03"
 },
 "ABNB": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 42.98642533936653,
 "eps_g_prev": null,
 "eps_last": 3.16,
@@ -52,7 +52,7 @@
 "next_earnings": "2027-02-11"
 },
 "ACGL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -15.730337078651688,
 "eps_g_prev": null,
 "eps_last": 3.0,
@@ -65,7 +65,7 @@
 "next_earnings": "2027-02-08"
 },
 "ACN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 46.22222222222223,
 "eps_g_prev": null,
 "eps_last": 3.29,
@@ -78,7 +78,7 @@
 "next_earnings": "2026-12-17"
 },
 "ADP": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 13.654618473895574,
 "eps_g_prev": null,
 "eps_last": 2.83,
@@ -117,7 +117,7 @@
 "next_earnings": "2027-02-10"
 },
 "AIZ": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 6.189555125725344,
 "eps_g_prev": null,
 "eps_last": 5.49,
@@ -130,7 +130,7 @@
 "next_earnings": "2027-02-09"
 },
 "AJG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 49.03846153846153,
 "eps_g_prev": null,
 "eps_last": 1.55,
@@ -143,7 +143,7 @@
 "next_earnings": "2027-01-28"
 },
 "ALL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -42.437275985663085,
 "eps_g_prev": null,
 "eps_last": 8.03,
@@ -156,7 +156,7 @@
 "next_earnings": "2027-02-03"
 },
 "ALLE": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 18.807339449541267,
 "eps_g_prev": null,
 "eps_last": 2.59,
@@ -169,7 +169,7 @@
 "next_earnings": "2027-02-16"
 },
 "AMGN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 19.392917369308606,
 "eps_g_prev": null,
 "eps_last": 7.08,
@@ -182,7 +182,7 @@
 "next_earnings": "2027-02-02"
 },
 "ANET": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 82.08955223880595,
 "eps_g_prev": null,
 "eps_last": 1.22,
@@ -195,7 +195,7 @@
 "next_earnings": "2027-02-09"
 },
 "APA": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 250.87719298245622,
 "eps_g_prev": null,
 "eps_last": 2.0,
@@ -205,10 +205,10 @@
 "sector": "Energy",
 "industry": "Oil & Gas E&P",
 "name": "APA Corporation",
-"next_earnings": null
+"next_earnings": "2027-02-24"
 },
 "APD": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 13000.0,
 "eps_g_prev": null,
 "eps_last": 2.62,
@@ -221,7 +221,7 @@
 "next_earnings": "2027-01-29"
 },
 "AVY": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 5.164319248826307,
 "eps_g_prev": null,
 "eps_last": 2.24,
@@ -234,7 +234,7 @@
 "next_earnings": "2027-02-03"
 },
 "AWK": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 0.0,
 "eps_g_prev": null,
 "eps_last": 1.94,
@@ -247,7 +247,7 @@
 "next_earnings": "2027-02-17"
 },
 "BALL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -130.5084745762712,
 "eps_g_prev": null,
 "eps_last": -0.36,
@@ -260,7 +260,7 @@
 "next_earnings": "2027-02-02"
 },
 "BAX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 733.3333333333333,
 "eps_g_prev": null,
 "eps_last": 0.57,
@@ -273,7 +273,7 @@
 "next_earnings": "2027-02-11"
 },
 "BBY": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 70.11494252873564,
 "eps_g_prev": null,
 "eps_last": 1.48,
@@ -286,7 +286,7 @@
 "next_earnings": "2027-03-02"
 },
 "BDX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 28.037383177570096,
 "eps_g_prev": null,
 "eps_last": 1.37,
@@ -299,7 +299,7 @@
 "next_earnings": "2027-02-09"
 },
 "BEN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 380.0,
 "eps_g_prev": null,
 "eps_last": 0.72,
@@ -312,7 +312,7 @@
 "next_earnings": "2027-01-29"
 },
 "BF-B": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 5.555555555555561,
 "eps_g_prev": null,
 "eps_last": 0.38,
@@ -325,7 +325,7 @@
 "next_earnings": "2026-12-03"
 },
 "BIIB": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -104.41640378548895,
 "eps_g_prev": null,
 "eps_last": -0.14,
@@ -338,7 +338,7 @@
 "next_earnings": "2027-02-05"
 },
 "BLK": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 25.385527876631087,
 "eps_g_prev": null,
 "eps_last": 10.57,
@@ -351,7 +351,7 @@
 "next_earnings": "2027-01-14"
 },
 "BNY": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 24.46808510638298,
 "eps_g_prev": null,
 "eps_last": 2.34,
@@ -364,7 +364,7 @@
 "next_earnings": "2027-01-15"
 },
 "BRK-B": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 384.4375986132504,
 "eps_g_prev": null,
 "eps_last": 10.334672,
@@ -374,7 +374,7 @@
 "sector": "Financials",
 "industry": "Insurance - Diversified",
 "name": "Berkshire Hathaway Inc. New",
-"next_earnings": null
+"next_earnings": "2027-03-01"
 },
 "BRO": {
 "fetched": "2026-11-27",
@@ -390,7 +390,7 @@
 "next_earnings": "2027-01-25"
 },
 "CAH": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 26.595744680851062,
 "eps_g_prev": null,
 "eps_last": 2.38,
@@ -403,7 +403,7 @@
 "next_earnings": "2027-02-04"
 },
 "CB": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 4.4349070100143,
 "eps_g_prev": null,
 "eps_last": 7.3,
@@ -416,7 +416,7 @@
 "next_earnings": "2027-02-02"
 },
 "CBOE": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 43.1578947368421,
 "eps_g_prev": null,
 "eps_last": 4.08,
@@ -429,7 +429,7 @@
 "next_earnings": "2027-02-05"
 },
 "CCEP": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 5.8999999999999995,
 "rev_g": 4.3999999999999995,
 "sector": "Consumer Staples",
@@ -438,7 +438,7 @@
 "next_earnings": "2027-02-18"
 },
 "CDW": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 11.312217194570136,
 "eps_g_prev": null,
 "eps_last": 2.46,
@@ -464,7 +464,7 @@
 "next_earnings": "2027-02-17"
 },
 "CHD": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 18.666666666666668,
 "eps_g_prev": null,
 "eps_last": 0.89,
@@ -477,7 +477,7 @@
 "next_earnings": "2027-01-29"
 },
 "CINF": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -58.368495077355846,
 "eps_g_prev": null,
 "eps_last": 2.96,
@@ -490,7 +490,7 @@
 "next_earnings": "2027-02-08"
 },
 "CL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 3.296703296703287,
 "eps_g_prev": null,
 "eps_last": 0.94,
@@ -503,7 +503,7 @@
 "next_earnings": "2027-01-29"
 },
 "CME": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 16.064257028112443,
 "eps_g_prev": null,
 "eps_last": 2.89,
@@ -516,7 +516,7 @@
 "next_earnings": "2027-02-03"
 },
 "CNC": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 98.96296296296296,
 "eps_g_prev": null,
 "eps_last": -0.14,
@@ -529,7 +529,7 @@
 "next_earnings": "2027-02-09"
 },
 "COP": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 142.02898550724638,
 "eps_g_prev": null,
 "eps_last": 3.34,
@@ -555,7 +555,7 @@
 "next_earnings": "2027-02-03"
 },
 "COST": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 14.991482112436113,
 "eps_g_prev": null,
 "eps_last": 6.75,
@@ -568,7 +568,7 @@
 "next_earnings": "2026-12-10"
 },
 "CPAY": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 44.75703324808184,
 "eps_g_prev": null,
 "eps_last": 5.66,
@@ -581,7 +581,7 @@
 "next_earnings": "2027-02-03"
 },
 "CRL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 523.6363636363635,
 "eps_g_prev": null,
 "eps_last": 6.86,
@@ -594,7 +594,7 @@
 "next_earnings": "2027-02-17"
 },
 "CRWD": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 157.14285714285714,
 "eps_g_prev": null,
 "eps_last": 0.02,
@@ -604,10 +604,10 @@
 "sector": "Information Technology",
 "industry": "Software - Infrastructure",
 "name": "CrowdStrike Holdings, Inc.",
-"next_earnings": null
+"next_earnings": "2027-03-02"
 },
 "CSX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 54.05405405405405,
 "eps_g_prev": null,
 "eps_last": 0.57,
@@ -620,7 +620,7 @@
 "next_earnings": "2027-01-28"
 },
 "CTAS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 13.333333333333346,
 "eps_g_prev": null,
 "eps_last": 1.36,
@@ -633,7 +633,7 @@
 "next_earnings": "2026-12-17"
 },
 "CVX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 178.021978021978,
 "eps_g_prev": null,
 "eps_last": 5.06,
@@ -646,7 +646,7 @@
 "next_earnings": "2027-01-29"
 },
 "DAL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -47.00482809057474,
 "eps_g_prev": null,
 "eps_last": 1.15,
@@ -659,7 +659,7 @@
 "next_earnings": "2027-01-13"
 },
 "DD": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 203.4090909090909,
 "eps_g_prev": null,
 "eps_last": 0.91,
@@ -672,7 +672,7 @@
 "next_earnings": "2027-02-09"
 },
 "DE": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 7.368421052631572,
 "eps_g_prev": null,
 "eps_last": 5.1,
@@ -685,7 +685,7 @@
 "next_earnings": "2027-02-11"
 },
 "DG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 33.33333333333333,
 "eps_g_prev": null,
 "eps_last": 2.48,
@@ -698,7 +698,7 @@
 "next_earnings": "2026-12-03"
 },
 "DGX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 28.703703703703688,
 "eps_g_prev": null,
 "eps_last": 2.78,
@@ -711,7 +711,7 @@
 "next_earnings": "2027-02-09"
 },
 "DHR": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 37.79527559055118,
 "eps_g_prev": null,
 "eps_last": 1.75,
@@ -724,7 +724,7 @@
 "next_earnings": "2027-01-27"
 },
 "DIS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 106.84931506849315,
 "eps_g_prev": null,
 "eps_last": 1.51,
@@ -737,7 +737,7 @@
 "next_earnings": "2027-02-01"
 },
 "DLTR": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 196.7032967032967,
 "eps_g_prev": null,
 "eps_last": 2.7,
@@ -750,7 +750,7 @@
 "next_earnings": "2027-03-15"
 },
 "DOC": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 111.76470588235294,
 "eps_g_prev": null,
 "eps_last": 0.02,
@@ -763,7 +763,7 @@
 "next_earnings": "2027-02-01"
 },
 "DRI": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -6.849315068493146,
 "eps_g_prev": null,
 "eps_last": 2.04,
@@ -789,7 +789,7 @@
 "next_earnings": "2027-02-11"
 },
 "EBAY": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -17.91044776119403,
 "eps_g_prev": null,
 "eps_last": 1.1,
@@ -799,10 +799,10 @@
 "sector": "Consumer Discretionary",
 "industry": "Internet Retail",
 "name": "eBay Inc.",
-"next_earnings": null
+"next_earnings": "2027-02-24"
 },
 "ECL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -4.8780487804877986,
 "eps_g_prev": null,
 "eps_last": 1.95,
@@ -815,7 +815,7 @@
 "next_earnings": "2027-02-09"
 },
 "ED": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 8.421052631578956,
 "eps_g_prev": null,
 "eps_last": 2.06,
@@ -828,7 +828,7 @@
 "next_earnings": "2027-02-18"
 },
 "EG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 0.4926108374384277,
 "eps_g_prev": null,
 "eps_last": 6.12,
@@ -841,7 +841,7 @@
 "next_earnings": "2027-02-03"
 },
 "EL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 392.30769230769226,
 "eps_g_prev": null,
 "eps_last": 0.64,
@@ -867,7 +867,7 @@
 "next_earnings": "2027-01-28"
 },
 "EMR": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 18.749999999999993,
 "eps_g_prev": null,
 "eps_last": 1.33,
@@ -880,7 +880,7 @@
 "next_earnings": "2027-02-02"
 },
 "EOG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 97.4074074074074,
 "eps_g_prev": null,
 "eps_last": 5.33,
@@ -906,7 +906,7 @@
 "next_earnings": "2027-02-22"
 },
 "EVRG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 250.0,
 "eps_g_prev": null,
 "eps_last": 2.59,
@@ -919,7 +919,7 @@
 "next_earnings": "2027-02-18"
 },
 "EW": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 6.000000000000005,
 "eps_g_prev": null,
 "eps_last": 0.53,
@@ -932,7 +932,7 @@
 "next_earnings": "2027-02-09"
 },
 "EXPD": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 61.58536585365854,
 "eps_g_prev": null,
 "eps_last": 2.65,
@@ -945,7 +945,7 @@
 "next_earnings": "2027-02-16"
 },
 "EXR": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 349.99999999999994,
 "eps_g_prev": null,
 "eps_last": 1.17,
@@ -958,7 +958,7 @@
 "next_earnings": "2027-02-18"
 },
 "FAST": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 20.689655172413794,
 "eps_g_prev": null,
 "eps_last": 0.35,
@@ -971,7 +971,7 @@
 "next_earnings": "2027-01-19"
 },
 "FDS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -15.384615384615385,
 "eps_g_prev": null,
 "eps_last": 3.41,
@@ -984,7 +984,7 @@
 "next_earnings": "2026-12-17"
 },
 "FTV": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 256.24999999999994,
 "eps_g_prev": null,
 "eps_last": 0.57,
@@ -997,7 +997,7 @@
 "next_earnings": "2027-02-03"
 },
 "GEHC": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 38.77551020408164,
 "eps_g_prev": null,
 "eps_last": 1.36,
@@ -1010,7 +1010,7 @@
 "next_earnings": "2027-02-03"
 },
 "GEN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 128.57142857142858,
 "eps_g_prev": null,
 "eps_last": 0.48,
@@ -1023,7 +1023,7 @@
 "next_earnings": "2027-02-04"
 },
 "GILD": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -20.16460905349795,
 "eps_g_prev": null,
 "eps_last": 1.94,
@@ -1036,7 +1036,7 @@
 "next_earnings": "2027-02-09"
 },
 "GPN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -59.84848484848485,
 "eps_g_prev": null,
 "eps_last": 1.06,
@@ -1049,7 +1049,7 @@
 "next_earnings": "2027-02-17"
 },
 "GRMN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 34.615384615384606,
 "eps_g_prev": null,
 "eps_last": 2.8,
@@ -1062,7 +1062,7 @@
 "next_earnings": "2027-02-17"
 },
 "GWW": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 102.94117647058823,
 "eps_g_prev": null,
 "eps_last": 12.42,
@@ -1075,7 +1075,7 @@
 "next_earnings": "2027-02-02"
 },
 "HAS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 68.90243902439025,
 "eps_g_prev": null,
 "eps_last": 2.77,
@@ -1101,7 +1101,7 @@
 "next_earnings": "2027-01-26"
 },
 "HLT": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 33.14606741573034,
 "eps_g_prev": null,
 "eps_last": 2.37,
@@ -1114,7 +1114,7 @@
 "next_earnings": "2027-02-10"
 },
 "HPQ": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -11.25000000000001,
 "eps_g_prev": null,
 "eps_last": 0.71,
@@ -1140,7 +1140,7 @@
 "next_earnings": "2027-02-23"
 },
 "HST": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -56.52173913043478,
 "eps_g_prev": null,
 "eps_last": 0.1,
@@ -1153,7 +1153,7 @@
 "next_earnings": "2027-02-17"
 },
 "HUM": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -70.06651884700665,
 "eps_g_prev": null,
 "eps_last": 1.35,
@@ -1166,7 +1166,7 @@
 "next_earnings": "2027-02-10"
 },
 "ICE": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 17.605633802816904,
 "eps_g_prev": null,
 "eps_last": 1.67,
@@ -1179,7 +1179,7 @@
 "next_earnings": "2027-02-04"
 },
 "IDXX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 17.941176470588232,
 "eps_g_prev": null,
 "eps_last": 4.01,
@@ -1192,7 +1192,7 @@
 "next_earnings": "2027-02-01"
 },
 "IEX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 14.705882352941178,
 "eps_g_prev": null,
 "eps_last": 1.95,
@@ -1205,7 +1205,7 @@
 "next_earnings": "2027-02-03"
 },
 "ILMN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 45.91836734693877,
 "eps_g_prev": null,
 "eps_last": 1.43,
@@ -1231,7 +1231,7 @@
 "next_earnings": "2027-02-09"
 },
 "IQV": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 8.808290155440423,
 "eps_g_prev": null,
 "eps_last": 2.1,
@@ -1257,7 +1257,7 @@
 "next_earnings": "2027-02-02"
 },
 "JNJ": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -95.88485849056603,
 "eps_g_prev": null,
 "eps_last": 0.087241,
@@ -1270,7 +1270,7 @@
 "next_earnings": "2027-01-26"
 },
 "KDP": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 20.40816326530612,
 "eps_g_prev": null,
 "eps_last": 0.59,
@@ -1296,7 +1296,7 @@
 "next_earnings": "2027-02-10"
 },
 "KIM": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 115.7894736842105,
 "eps_g_prev": null,
 "eps_last": 0.41,
@@ -1309,7 +1309,7 @@
 "next_earnings": "2027-02-11"
 },
 "KO": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 8.139534883720938,
 "eps_g_prev": null,
 "eps_last": 0.93,
@@ -1335,7 +1335,7 @@
 "next_earnings": "2026-12-03"
 },
 "LH": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 3.2051282051282075,
 "eps_g_prev": null,
 "eps_last": 3.22,
@@ -1348,7 +1348,7 @@
 "next_earnings": "2027-02-23"
 },
 "LIN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -10.51344743276283,
 "eps_g_prev": null,
 "eps_last": 3.66,
@@ -1361,7 +1361,7 @@
 "next_earnings": "2027-02-04"
 },
 "LLY": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 16.264090177133653,
 "eps_g_prev": null,
 "eps_last": 7.22,
@@ -1374,7 +1374,7 @@
 "next_earnings": "2027-02-03"
 },
 "LMT": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 14.67625899280575,
 "eps_g_prev": null,
 "eps_last": 7.97,
@@ -1387,7 +1387,7 @@
 "next_earnings": "2027-01-26"
 },
 "LUV": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 450.0,
 "eps_g_prev": null,
 "eps_last": 0.55,
@@ -1400,7 +1400,7 @@
 "next_earnings": "2027-01-27"
 },
 "LYV": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 312.1951219512195,
 "eps_g_prev": null,
 "eps_last": 1.69,
@@ -1413,7 +1413,7 @@
 "next_earnings": "2027-02-18"
 },
 "MA": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 21.658986175115217,
 "eps_g_prev": null,
 "eps_last": 5.28,
@@ -1426,7 +1426,7 @@
 "next_earnings": "2027-01-28"
 },
 "MAR": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 13.857677902621726,
 "eps_g_prev": null,
 "eps_last": 3.04,
@@ -1439,7 +1439,7 @@
 "next_earnings": "2027-02-09"
 },
 "MAS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 29.99999999999999,
 "eps_g_prev": null,
 "eps_last": 1.17,
@@ -1452,7 +1452,7 @@
 "next_earnings": "2027-02-09"
 },
 "MCK": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 17.040358744394617,
 "eps_g_prev": null,
 "eps_last": 10.44,
@@ -1465,7 +1465,7 @@
 "next_earnings": "2027-02-03"
 },
 "MDLZ": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 78.94014802911464,
 "eps_g_prev": null,
 "eps_last": 1.02,
@@ -1478,7 +1478,7 @@
 "next_earnings": "2027-02-02"
 },
 "MET": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 200.81967213114757,
 "eps_g_prev": null,
 "eps_last": 3.67,
@@ -1491,7 +1491,7 @@
 "next_earnings": "2027-02-10"
 },
 "MMM": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 69.6774193548387,
 "eps_g_prev": null,
 "eps_last": 2.63,
@@ -1504,7 +1504,7 @@
 "next_earnings": "2027-01-19"
 },
 "MO": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 7.0921985815602895,
 "eps_g_prev": null,
 "eps_last": 1.51,
@@ -1517,7 +1517,7 @@
 "next_earnings": "2027-01-28"
 },
 "MPC": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 489.57871396895786,
 "eps_g_prev": null,
 "eps_last": 26.59,
@@ -1530,7 +1530,7 @@
 "next_earnings": "2027-02-02"
 },
 "MRK": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -12.068965517241372,
 "eps_g_prev": null,
 "eps_last": 2.04,
@@ -1543,7 +1543,7 @@
 "next_earnings": "2027-02-02"
 },
 "MRNA": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 174.50980392156862,
 "eps_g_prev": null,
 "eps_last": 0.38,
@@ -1556,7 +1556,7 @@
 "next_earnings": "2027-02-12"
 },
 "MRSH": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 11.920529801324498,
 "eps_g_prev": null,
 "eps_last": 1.69,
@@ -1569,7 +1569,7 @@
 "next_earnings": "2027-01-28"
 },
 "MSCI": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 14.352941176470596,
 "eps_g_prev": null,
 "eps_last": 4.86,
@@ -1582,7 +1582,7 @@
 "next_earnings": "2027-01-26"
 },
 "MSI": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -8.108108108108109,
 "eps_g_prev": null,
 "eps_last": 3.06,
@@ -1595,7 +1595,7 @@
 "next_earnings": "2027-02-09"
 },
 "MTD": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 16.27246925260169,
 "eps_g_prev": null,
 "eps_last": 12.29,
@@ -1608,7 +1608,7 @@
 "next_earnings": "2027-02-04"
 },
 "NDAQ": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 31.506849315068493,
 "eps_g_prev": null,
 "eps_last": 0.96,
@@ -1621,7 +1621,7 @@
 "next_earnings": "2027-01-28"
 },
 "NDSN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 22.97297297297296,
 "eps_g_prev": null,
 "eps_last": 2.73,
@@ -1634,7 +1634,7 @@
 "next_earnings": "2026-12-15"
 },
 "NUE": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 120.53231939163499,
 "eps_g_prev": null,
 "eps_last": 5.8,
@@ -1647,7 +1647,7 @@
 "next_earnings": "2027-01-25"
 },
 "NXPI": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 40.322580645161295,
 "eps_g_prev": null,
 "eps_last": 3.48,
@@ -1671,7 +1671,7 @@
 "next_earnings": "2027-03-03"
 },
 "OMC": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 35.99999999999999,
 "eps_g_prev": null,
 "eps_last": 2.38,
@@ -1684,7 +1684,7 @@
 "next_earnings": "2027-02-17"
 },
 "P": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 81.24999999999999,
 "eps_g_prev": null,
 "eps_last": 0.29,
@@ -1694,10 +1694,10 @@
 "sector": "Information Technology",
 "industry": "Computer Hardware",
 "name": "Everpure, Inc.",
-"next_earnings": null
+"next_earnings": "2027-02-24"
 },
 "PANW": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 21.276595744680847,
 "eps_g_prev": null,
 "eps_last": 0.57,
@@ -1736,7 +1736,7 @@
 "next_earnings": "2027-02-02"
 },
 "PFG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 62.56983240223464,
 "eps_g_prev": null,
 "eps_last": 2.91,
@@ -1749,7 +1749,7 @@
 "next_earnings": "2027-02-08"
 },
 "PG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 1.0256410256410264,
 "eps_g_prev": null,
 "eps_last": 1.97,
@@ -1775,7 +1775,7 @@
 "next_earnings": "2027-01-27"
 },
 "PKG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 16.733067729083682,
 "eps_g_prev": null,
 "eps_last": 2.93,
@@ -1788,7 +1788,7 @@
 "next_earnings": "2027-01-26"
 },
 "PNW": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 2.949852507374634,
 "eps_g_prev": null,
 "eps_last": 3.49,
@@ -1798,10 +1798,10 @@
 "sector": "Utilities",
 "industry": "Utilities - Regulated Electric",
 "name": "Pinnacle West Capital Corporati",
-"next_earnings": null
+"next_earnings": "2027-02-25"
 },
 "PPG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 1.0000000000000009,
 "eps_g_prev": null,
 "eps_last": 2.02,
@@ -1814,7 +1814,7 @@
 "next_earnings": "2027-01-26"
 },
 "PRU": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -1.246882793017452,
 "eps_g_prev": null,
 "eps_last": 3.96,
@@ -1827,7 +1827,7 @@
 "next_earnings": "2027-02-02"
 },
 "PSA": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -35.49618320610687,
 "eps_g_prev": null,
 "eps_last": 1.69,
@@ -1840,7 +1840,7 @@
 "next_earnings": "2027-02-11"
 },
 "PSX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 4300.0,
 "eps_g_prev": null,
 "eps_last": 14.08,
@@ -1853,7 +1853,7 @@
 "next_earnings": "2027-02-03"
 },
 "PTC": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -51.02040816326531,
 "eps_g_prev": null,
 "eps_last": 1.44,
@@ -1866,7 +1866,7 @@
 "next_earnings": "2027-02-09"
 },
 "PYPL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -3.8461538461538494,
 "eps_g_prev": null,
 "eps_last": 1.25,
@@ -1879,7 +1879,7 @@
 "next_earnings": "2027-02-02"
 },
 "RCL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 12.369337979094075,
 "eps_g_prev": null,
 "eps_last": 6.45,
@@ -1892,7 +1892,7 @@
 "next_earnings": "2027-01-26"
 },
 "REGN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 35.4625550660793,
 "eps_g_prev": null,
 "eps_last": 18.45,
@@ -1905,7 +1905,7 @@
 "next_earnings": "2027-01-28"
 },
 "RL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 46.686746987951814,
 "eps_g_prev": null,
 "eps_last": 4.87,
@@ -1918,7 +1918,7 @@
 "next_earnings": "2027-02-04"
 },
 "ROP": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 32.6086956521739,
 "eps_g_prev": null,
 "eps_last": 4.88,
@@ -1931,7 +1931,7 @@
 "next_earnings": "2027-01-26"
 },
 "RSG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 9.659090909090905,
 "eps_g_prev": null,
 "eps_last": 1.93,
@@ -1944,7 +1944,7 @@
 "next_earnings": "2027-02-16"
 },
 "RVTY": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 39.57574999999999,
 "eps_g_prev": null,
 "eps_last": 0.558303,
@@ -1957,7 +1957,7 @@
 "next_earnings": "2027-02-01"
 },
 "SBUX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 403.95906827364126,
 "eps_g_prev": null,
 "eps_last": 0.59,
@@ -1970,7 +1970,7 @@
 "next_earnings": "2027-01-27"
 },
 "SJM": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 839.0243902439024,
 "eps_g_prev": null,
 "eps_last": 3.03,
@@ -1983,7 +1983,7 @@
 "next_earnings": "2027-02-25"
 },
 "SPG": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -17.20430107526882,
 "eps_g_prev": null,
 "eps_last": 1.54,
@@ -1996,7 +1996,7 @@
 "next_earnings": "2027-02-01"
 },
 "STE": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 12.886597938144332,
 "eps_g_prev": null,
 "eps_last": 2.19,
@@ -2009,7 +2009,7 @@
 "next_earnings": "2027-02-03"
 },
 "SWK": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 438.235294117647,
 "eps_g_prev": null,
 "eps_last": 1.83,
@@ -2022,7 +2022,7 @@
 "next_earnings": "2027-02-03"
 },
 "SWKS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -84.04255319148936,
 "eps_g_prev": null,
 "eps_last": 0.15,
@@ -2035,7 +2035,7 @@
 "next_earnings": "2027-02-02"
 },
 "TEAM": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 275.0,
 "eps_g_prev": null,
 "eps_last": 0.35,
@@ -2048,7 +2048,7 @@
 "next_earnings": "2027-02-04"
 },
 "TECH": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -25.0,
 "eps_g_prev": null,
 "eps_last": 0.18,
@@ -2061,7 +2061,7 @@
 "next_earnings": "2027-02-09"
 },
 "TGT": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 75.49668874172185,
 "eps_g_prev": null,
 "eps_last": 2.65,
@@ -2071,10 +2071,10 @@
 "sector": "Consumer Staples",
 "industry": "Discount Stores",
 "name": "Target Corporation",
-"next_earnings": null
+"next_earnings": "2027-03-03"
 },
 "TMO": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 8.665105386416865,
 "eps_g_prev": null,
 "eps_last": 4.64,
@@ -2087,7 +2087,7 @@
 "next_earnings": "2027-01-28"
 },
 "TRGP": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 38.18181818181817,
 "eps_g_prev": null,
 "eps_last": 3.04,
@@ -2113,7 +2113,7 @@
 "next_earnings": "2027-02-04"
 },
 "TRV": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 9.708737864077657,
 "eps_g_prev": null,
 "eps_last": 9.04,
@@ -2126,7 +2126,7 @@
 "next_earnings": "2027-01-20"
 },
 "TXN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 77.02702702702705,
 "eps_g_prev": null,
 "eps_last": 2.62,
@@ -2139,7 +2139,7 @@
 "next_earnings": "2027-01-26"
 },
 "TYL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 20.725388601036276,
 "eps_g_prev": null,
 "eps_last": 2.33,
@@ -2152,7 +2152,7 @@
 "next_earnings": "2027-02-10"
 },
 "ULTA": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 13.321799307958472,
 "eps_g_prev": null,
 "eps_last": 6.55,
@@ -2165,7 +2165,7 @@
 "next_earnings": "2026-12-03"
 },
 "UNP": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 15.946843853820614,
 "eps_g_prev": null,
 "eps_last": 3.49,
@@ -2178,7 +2178,7 @@
 "next_earnings": "2027-01-26"
 },
 "UPS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -11.612903225806448,
 "eps_g_prev": null,
 "eps_last": 1.37,
@@ -2191,7 +2191,7 @@
 "next_earnings": "2027-01-26"
 },
 "URI": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 35.38038496791933,
 "eps_g_prev": null,
 "eps_last": 14.77,
@@ -2204,7 +2204,7 @@
 "next_earnings": "2027-01-27"
 },
 "V": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 21.755725190839687,
 "eps_g_prev": null,
 "eps_last": 3.19,
@@ -2217,7 +2217,7 @@
 "next_earnings": "2027-01-26"
 },
 "VEEV": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 39.49579831932773,
 "eps_g_prev": null,
 "eps_last": 1.66,
@@ -2230,7 +2230,7 @@
 "next_earnings": "2026-12-03"
 },
 "VLO": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 576.7705382436261,
 "eps_g_prev": null,
 "eps_last": 23.89,
@@ -2243,7 +2243,7 @@
 "next_earnings": "2027-01-28"
 },
 "VLTO": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 8.421052631578956,
 "eps_g_prev": null,
 "eps_last": 1.03,
@@ -2256,7 +2256,7 @@
 "next_earnings": "2027-02-02"
 },
 "VRSN": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 3.524229074889871,
 "eps_g_prev": null,
 "eps_last": 2.35,
@@ -2269,7 +2269,7 @@
 "next_earnings": "2027-02-04"
 },
 "VRTX": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -39.04761904761905,
 "eps_g_prev": null,
 "eps_last": 2.56,
@@ -2282,7 +2282,7 @@
 "next_earnings": "2027-02-11"
 },
 "VTRS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -154.5454545454546,
 "eps_g_prev": null,
 "eps_last": -0.28,
@@ -2292,10 +2292,10 @@
 "sector": "Health Care",
 "industry": "Drug Manufacturers - Specialty & Generic",
 "name": "Viatris Inc.",
-"next_earnings": null
+"next_earnings": "2027-02-25"
 },
 "WAB": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 33.70165745856353,
 "eps_g_prev": null,
 "eps_last": 2.42,
@@ -2308,7 +2308,7 @@
 "next_earnings": "2027-02-10"
 },
 "WAT": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -67.2,
 "eps_g_prev": null,
 "eps_last": 0.82,
@@ -2321,7 +2321,7 @@
 "next_earnings": "2027-02-10"
 },
 "WELL": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 31.70731707317075,
 "eps_g_prev": null,
 "eps_last": 0.54,
@@ -2347,7 +2347,7 @@
 "next_earnings": "2027-01-27"
 },
 "WMT": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -19.480519480519483,
 "eps_g_prev": null,
 "eps_last": 0.62,
@@ -2360,7 +2360,7 @@
 "next_earnings": "2027-02-18"
 },
 "WRB": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -10.937500000000009,
 "eps_g_prev": null,
 "eps_last": 1.14,
@@ -2373,7 +2373,7 @@
 "next_earnings": "2027-01-25"
 },
 "WST": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 57.29166666666667,
 "eps_g_prev": null,
 "eps_last": 3.02,
@@ -2386,7 +2386,7 @@
 "next_earnings": "2027-02-18"
 },
 "WTW": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 4.180064308681683,
 "eps_g_prev": null,
 "eps_last": 3.24,
@@ -2399,7 +2399,7 @@
 "next_earnings": "2027-02-04"
 },
 "XOM": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 111.36363636363637,
 "eps_g_prev": null,
 "eps_last": 3.72,
@@ -2412,7 +2412,7 @@
 "next_earnings": "2027-01-29"
 },
 "ZBH": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 29.87012987012987,
 "eps_g_prev": null,
 "eps_last": 1.0,
@@ -2425,7 +2425,7 @@
 "next_earnings": "2027-02-10"
 },
 "ZBRA": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": 74.11167512690356,
 "eps_g_prev": null,
 "eps_last": 3.43,
@@ -2438,7 +2438,7 @@
 "next_earnings": "2027-02-09"
 },
 "ZS": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-03",
 "eps_g": -142.85714285714286,
 "eps_g_prev": null,
 "eps_last": -0.17,
@@ -2448,7 +2448,7 @@
 "sector": "Information Technology",
 "industry": "Software - Infrastructure",
 "name": "Zscaler, Inc.",
-"next_earnings": null
+"next_earnings": "2027-02-25"
 },
 "APH": {
 "fetched": "2026-12-01",
@@ -2626,5 +2626,109 @@
 "industry": "Software - Infrastructure",
 "name": "Block, Inc.",
 "next_earnings": "2027-03-01"
+},
+"CSCO": {
+"fetched": "2026-12-03",
+"eps_g": 58.33333333333333,
+"eps_g_prev": null,
+"eps_last": 1.14,
+"rev_g": 24.41712020425989,
+"rev_g_prev": null,
+"rev_last": 18517000000.0,
+"sector": "Information Technology",
+"industry": "Communication Equipment",
+"name": "Cisco Systems, Inc.",
+"next_earnings": "2027-02-10"
+},
+"FFIV": {
+"fetched": "2026-12-03",
+"eps_g": -0.9202453987730002,
+"eps_g_prev": null,
+"eps_last": 3.23,
+"rev_g": 13.250009258230566,
+"rev_g_prev": null,
+"rev_last": 917427000.0,
+"sector": "Information Technology",
+"industry": "Software - Infrastructure",
+"name": "F5, Inc.",
+"next_earnings": "2027-01-26"
+},
+"FTNT": {
+"fetched": "2026-12-03",
+"eps_g": 38.70967741935484,
+"eps_g_prev": null,
+"eps_last": 0.86,
+"rev_g": 20.49394167777842,
+"rev_g_prev": null,
+"rev_last": 2078400000.0,
+"sector": "Information Technology",
+"industry": "Software - Infrastructure",
+"name": "Fortinet, Inc.",
+"next_earnings": "2027-02-04"
+},
+"IR": {
+"fetched": "2026-12-03",
+"eps_g": 183.6065573770492,
+"eps_g_prev": null,
+"eps_last": 1.73,
+"rev_g": 5.621483375959079,
+"rev_g_prev": null,
+"rev_last": 2064900000.0,
+"sector": "Industrials",
+"industry": "Specialty Industrial Machinery",
+"name": "Ingersoll Rand Inc.",
+"next_earnings": "2027-02-11"
+},
+"PM": {
+"fetched": "2026-12-03",
+"eps_g": -4.932735426008963,
+"eps_g_prev": null,
+"eps_last": 2.12,
+"rev_g": 5.467957584140157,
+"rev_g_prev": null,
+"rev_last": 11438000000.0,
+"sector": "Consumer Staples",
+"industry": "Tobacco",
+"name": "Philip Morris International Inc",
+"next_earnings": "2027-02-04"
+},
+"SHW": {
+"fetched": "2026-12-03",
+"eps_g": 0.8955223880596956,
+"eps_g_prev": null,
+"eps_last": 3.38,
+"rev_g": 7.892170740146582,
+"rev_g_prev": null,
+"rev_last": 6860000000.0,
+"sector": "Materials",
+"industry": "Specialty Chemicals",
+"name": "Sherwin-Williams Company (The)",
+"next_earnings": "2027-01-26"
+},
+"WEC": {
+"fetched": "2026-12-03",
+"eps_g": 42.16867469879518,
+"eps_g_prev": null,
+"eps_last": 1.18,
+"rev_g": 8.868821292775666,
+"rev_g_prev": null,
+"rev_last": 2290600000.0,
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"name": "WEC Energy Group, Inc.",
+"next_earnings": "2027-02-02"
+},
+"YUM": {
+"fetched": "2026-12-03",
+"eps_g": 319.8581560283688,
+"eps_g_prev": null,
+"eps_last": 5.92,
+"rev_g": 3.686868686868687,
+"rev_g_prev": null,
+"rev_last": 2053000000.0,
+"sector": "Consumer Discretionary",
+"industry": "Restaurants",
+"name": "Yum! Brands, Inc.",
+"next_earnings": "2027-02-03"
 }
 }
