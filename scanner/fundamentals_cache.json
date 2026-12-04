@@ -312,17 +312,15 @@
 "next_earnings": "2027-01-29"
 },
 "BF-B": {
-"fetched": "2026-12-03",
-"eps_g": 5.555555555555561,
-"eps_g_prev": null,
-"eps_last": 0.38,
+"fetched": "2026-12-04",
 "rev_g": -1.406926406926407,
 "rev_g_prev": null,
 "rev_last": 911000000.0,
+"eps_g": 3.5000000000000004,
 "sector": "Consumer Staples",
 "industry": "Beverages - Wineries & Distilleries",
 "name": "Brown Forman Inc",
-"next_earnings": "2026-12-03"
+"next_earnings": "2027-03-03"
 },
 "BIIB": {
 "fetched": "2026-12-03",
@@ -685,17 +683,15 @@
 "next_earnings": "2027-02-11"
 },
 "DG": {
-"fetched": "2026-12-03",
-"eps_g": 33.33333333333333,
-"eps_g_prev": null,
-"eps_last": 2.48,
+"fetched": "2026-12-04",
 "rev_g": 5.244750127636425,
 "rev_g_prev": null,
 "rev_last": 11290380000.0,
+"eps_g": 33.800000000000004,
 "sector": "Consumer Staples",
 "industry": "Discount Stores",
 "name": "Dollar General Corporation",
-"next_earnings": "2026-12-03"
+"next_earnings": "2027-03-11"
 },
 "DGX": {
 "fetched": "2026-12-03",
@@ -2152,17 +2148,15 @@
 "next_earnings": "2027-02-10"
 },
 "ULTA": {
-"fetched": "2026-12-03",
-"eps_g": 13.321799307958472,
-"eps_g_prev": null,
-"eps_last": 6.55,
+"fetched": "2026-12-04",
 "rev_g": 8.86533076035631,
 "rev_g_prev": null,
 "rev_last": 3035676000.0,
+"eps_g": 9.0,
 "sector": "Consumer Discretionary",
 "industry": "Specialty Retail",
 "name": "Ulta Beauty, Inc.",
-"next_earnings": "2026-12-03"
+"next_earnings": "2027-03-11"
 },
 "UNP": {
 "fetched": "2026-12-03",
@@ -2217,17 +2211,15 @@
 "next_earnings": "2027-01-26"
 },
 "VEEV": {
-"fetched": "2026-12-03",
-"eps_g": 39.49579831932773,
-"eps_g_prev": null,
-"eps_last": 1.66,
+"fetched": "2026-12-04",
 "rev_g": 17.600474476004365,
 "rev_g_prev": null,
 "rev_last": 927963000.0,
+"eps_g": 28.9,
 "sector": "Health Care",
 "industry": "Health Information Services",
 "name": "Veeva Systems Inc.",
-"next_earnings": "2026-12-03"
+"next_earnings": "2027-03-10"
 },
 "VLO": {
 "fetched": "2026-12-03",
@@ -2729,6 +2721,17 @@
 "sector": "Consumer Discretionary",
 "industry": "Restaurants",
 "name": "Yum! Brands, Inc.",
+"next_earnings": "2027-02-03"
+},
+"JCI": {
+"fetched": "2026-12-04",
+"rev_g": 10.416019869605712,
+"rev_g_prev": null,
+"rev_last": 7113000000.0,
+"eps_g": -42.9,
+"sector": "Industrials",
+"industry": "Building Products & Equipment",
+"name": "Johnson Controls International ",
 "next_earnings": "2027-02-03"
 }
 }
