@@ -540,7 +540,7 @@
 "next_earnings": "2027-02-04"
 },
 "COR": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "eps_g": 254.85714285714286,
 "eps_g_prev": null,
 "eps_last": 2.71,
@@ -889,7 +889,7 @@
 "next_earnings": "2027-02-23"
 },
 "ERIE": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "eps_g": -0.571428571428572,
 "eps_g_prev": null,
 "eps_last": 3.48,
@@ -1214,7 +1214,7 @@
 "next_earnings": "2027-02-04"
 },
 "INCY": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "eps_g": -282.93838862559244,
 "eps_g_prev": null,
 "eps_last": -3.86,
@@ -1318,7 +1318,7 @@
 "next_earnings": "2027-02-09"
 },
 "KR": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "eps_g": 15.384615384615385,
 "eps_g_prev": null,
 "eps_last": 1.05,
@@ -1328,7 +1328,7 @@
 "sector": "Consumer Staples",
 "industry": "Grocery Stores",
 "name": "Kroger Company (The)",
-"next_earnings": "2026-12-03"
+"next_earnings": "2027-03-04"
 },
 "LH": {
 "fetched": "2026-12-03",
@@ -1719,7 +1719,7 @@
 "next_earnings": "2026-12-18"
 },
 "PFE": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "eps_g": -9.677419354838701,
 "eps_g_prev": null,
 "eps_last": 0.56,
@@ -2326,7 +2326,7 @@
 "next_earnings": "2027-02-09"
 },
 "WM": {
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "eps_g": 37.583892617449656,
 "eps_g_prev": null,
 "eps_last": 2.05,
@@ -2733,5 +2733,31 @@
 "industry": "Building Products & Equipment",
 "name": "Johnson Controls International ",
 "next_earnings": "2027-02-03"
+},
+"AMCR": {
+"fetched": "2026-12-05",
+"eps_g": -8.771929824561392,
+"eps_g_prev": null,
+"eps_last": 0.52,
+"rev_g": 6.684073107049608,
+"rev_g_prev": null,
+"rev_last": 6129000000.0,
+"sector": "Consumer Discretionary",
+"industry": "Packaging & Containers",
+"name": "Amcor plc",
+"next_earnings": "2027-02-02"
+},
+"BMY": {
+"fetched": "2026-12-05",
+"eps_g": -2.77777777777778,
+"eps_g_prev": null,
+"eps_last": 1.05,
+"rev_g": 6.930126002290951,
+"rev_g_prev": null,
+"rev_last": 13069000000.0,
+"sector": "Health Care",
+"industry": "Drug Manufacturers - General",
+"name": "Bristol-Myers Squibb Company",
+"next_earnings": "2027-02-04"
 }
 }
