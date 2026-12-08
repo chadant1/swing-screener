@@ -91,13 +91,11 @@
 "next_earnings": "2027-01-27"
 },
 "AFL": {
-"fetched": "2026-11-27",
-"eps_g": -80.1948051948052,
-"eps_g_prev": null,
-"eps_last": 0.61,
+"fetched": "2026-12-08",
 "rev_g": -29.626538702274154,
 "rev_g_prev": null,
 "rev_last": 3373000000.0,
+"eps_g": -81.5,
 "sector": "Financials",
 "industry": "Insurance - Life",
 "name": "AFLAC Incorporated",
@@ -375,13 +373,11 @@
 "next_earnings": "2027-03-01"
 },
 "BRO": {
-"fetched": "2026-11-27",
-"eps_g": -1.4705882352941189,
-"eps_g_prev": null,
-"eps_last": 0.67,
+"fetched": "2026-12-08",
 "rev_g": 9.67741935483871,
 "rev_g_prev": null,
 "rev_last": 1700000000.0,
+"eps_g": 5.7,
 "sector": "Financials",
 "industry": "Insurance Brokers",
 "name": "Brown & Brown, Inc.",
@@ -1084,13 +1080,11 @@
 "next_earnings": "2027-02-09"
 },
 "HCA": {
-"fetched": "2026-11-27",
-"eps_g": 4.454022988505741,
-"eps_g_prev": null,
-"eps_last": 7.27,
-"rev_g": 3.590626794008663,
+"fetched": "2026-12-08",
+"rev_g": 3.9423232705081817,
 "rev_g_prev": null,
-"rev_last": 19849000000.0,
+"rev_last": 19247000000.0,
+"eps_g": -3.9,
 "sector": "Health Care",
 "industry": "Medical Care Facilities",
 "name": "HCA Healthcare, Inc.",
@@ -1240,13 +1234,11 @@
 "next_earnings": "2027-02-11"
 },
 "JKHY": {
-"fetched": "2026-11-27",
-"eps_g": 15.736040609137047,
-"eps_g_prev": null,
-"eps_last": 2.28,
+"fetched": "2026-12-08",
 "rev_g": 8.811176012581855,
 "rev_g_prev": null,
 "rev_last": 701547000.0,
+"eps_g": 11.4,
 "sector": "Information Technology",
 "industry": "Information Technology Services",
 "name": "Jack Henry & Associates, Inc.",
@@ -1656,11 +1648,11 @@
 "next_earnings": "2027-02-01"
 },
 "OKTA": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-08",
 "rev_g": 10.576923076923077,
 "rev_g_prev": null,
 "rev_last": 805000000.0,
-"eps_g": 73.1,
+"eps_g": 181.4,
 "sector": "Information Technology",
 "industry": "Software - Infrastructure",
 "name": "Okta, Inc.",
@@ -1706,13 +1698,11 @@
 "next_earnings": "2027-02-16"
 },
 "PAYX": {
-"fetched": "2026-11-27",
-"eps_g": 14.150943396226406,
-"eps_g_prev": null,
-"eps_last": 1.21,
-"rev_g": 5.876623376623376,
+"fetched": "2026-12-08",
+"rev_g": 5.916644331278477,
 "rev_g_prev": null,
-"rev_last": 1630500000.0,
+"rev_last": 1580700000.0,
+"eps_g": 12.0,
 "sector": "Information Technology",
 "industry": "Software - Application",
 "name": "Paychex, Inc.",
@@ -2456,23 +2446,18 @@
 "next_earnings": "2027-01-27"
 },
 "CCL": {
-"fetched": "2026-12-01",
-"eps_g": 5.26315789473683,
-"eps_g_prev": null,
-"eps_last": 1.4,
+"fetched": "2026-12-08",
 "rev_g": 3.4588495032503372,
 "rev_g_prev": null,
 "rev_last": 8435000000.0,
+"eps_g": 3.6999999999999997,
 "sector": "Consumer Discretionary",
 "industry": "Travel Services",
 "name": "Carnival Corporation Ltd.",
 "next_earnings": "2026-12-18"
 },
 "IFF": {
-"fetched": "2026-12-01",
-"eps_g": -237.5,
-"eps_g_prev": null,
-"eps_last": -0.22,
+"fetched": "2026-12-08",
 "rev_g": 3.9058319957196366,
 "rev_g_prev": null,
 "rev_last": 1942000000.0,
@@ -2495,13 +2480,11 @@
 "next_earnings": "2027-02-02"
 },
 "MPWR": {
-"fetched": "2026-12-01",
-"eps_g": 47.32620320855613,
-"eps_g_prev": null,
-"eps_last": 5.51,
+"fetched": "2026-12-08",
 "rev_g": 63.110166364613065,
 "rev_g_prev": null,
 "rev_last": 1202409000.0,
+"eps_g": 50.8,
 "sector": "Information Technology",
 "industry": "Semiconductors",
 "name": "Monolithic Power Systems, Inc.",
@@ -2521,10 +2504,10 @@
 "next_earnings": "2027-01-20"
 },
 "D": {
-"fetched": "2026-12-02",
-"rev_g": 47.42782152230971,
+"fetched": "2026-12-08",
+"rev_g": 23.99113082039911,
 "rev_g_prev": null,
-"rev_last": 5617000000.0,
+"rev_last": 5592000000.0,
 "eps_g": 15.299999999999999,
 "sector": "Utilities",
 "industry": "Utilities - Regulated Electric",
@@ -2554,7 +2537,7 @@
 "next_earnings": "2027-02-10"
 },
 "J": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-08",
 "rev_g": 34.45652833594127,
 "rev_g_prev": null,
 "rev_last": 4076410000.0,
@@ -2576,7 +2559,7 @@
 "next_earnings": "2027-01-27"
 },
 "PLTR": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-08",
 "rev_g": 95.87051643733088,
 "rev_g_prev": null,
 "rev_last": 2313411000.0,
@@ -2598,7 +2581,7 @@
 "next_earnings": "2027-02-18"
 },
 "SPGI": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-08",
 "rev_g": 6.82544292767935,
 "rev_g_prev": null,
 "rev_last": 3678000000.0,
@@ -2609,7 +2592,7 @@
 "next_earnings": "2027-02-09"
 },
 "XYZ": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-08",
 "rev_g": 9.884084126907291,
 "rev_g_prev": null,
 "rev_last": 6719359000.0,
@@ -2759,5 +2742,38 @@
 "industry": "Drug Manufacturers - General",
 "name": "Bristol-Myers Squibb Company",
 "next_earnings": "2027-02-04"
+},
+"KMB": {
+"fetched": "2026-12-08",
+"rev_g": -0.38554216867469876,
+"rev_g_prev": null,
+"rev_last": 4134000000.0,
+"eps_g": 302.0,
+"sector": "Consumer Staples",
+"industry": "Household & Personal Products",
+"name": "Kimberly-Clark Corporation",
+"next_earnings": "2027-02-02"
+},
+"SHOP": {
+"fetched": "2026-12-08",
+"rev_g": 31.575246132208157,
+"rev_g_prev": null,
+"rev_last": 3742000000.0,
+"eps_g": 75.0,
+"sector": "Information Technology",
+"industry": "Software - Application",
+"name": "Shopify Inc.",
+"next_earnings": "2027-02-10"
+},
+"SN": {
+"fetched": "2026-12-08",
+"rev_g": 21.235339581902053,
+"rev_g_prev": null,
+"rev_last": 1976427000.0,
+"eps_g": 79.3,
+"sector": "Consumer Discretionary",
+"industry": "Furnishings, Fixtures & Appliances",
+"name": "SharkNinja, Inc.",
+"next_earnings": "2027-02-10"
 }
 }
