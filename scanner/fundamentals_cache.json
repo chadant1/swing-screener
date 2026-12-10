@@ -189,17 +189,14 @@
 "next_earnings": "2027-01-29"
 },
 "AVY": {
-"fetched": "2026-12-03",
-"eps_g": 5.164319248826307,
-"eps_g_prev": null,
-"eps_last": 2.24,
+"fetched": "2026-12-10",
 "rev_g": 5.235838411193861,
 "rev_g_prev": null,
 "rev_last": 2331500000.0,
-"sector": "Consumer Discretionary",
-"industry": "Packaging & Containers",
-"name": "Avery Dennison Corporation",
-"next_earnings": "2027-02-03"
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
 },
 "AWK": {
 "fetched": "2026-12-09",
@@ -266,15 +263,14 @@
 "next_earnings": "2027-01-29"
 },
 "BF-B": {
-"fetched": "2026-12-04",
-"rev_g": -1.406926406926407,
+"fetched": "2026-12-10",
+"rev_g": -0.8396305625524769,
 "rev_g_prev": null,
-"rev_last": 911000000.0,
-"eps_g": 3.5000000000000004,
-"sector": "Consumer Staples",
-"industry": "Beverages - Wineries & Distilleries",
-"name": "Brown Forman Inc",
-"next_earnings": "2027-03-03"
+"rev_last": 1181000000.0,
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
 },
 "BIIB": {
 "fetched": "2026-12-09",
@@ -640,17 +636,14 @@
 "next_earnings": "2027-03-15"
 },
 "DOC": {
-"fetched": "2026-12-03",
-"eps_g": 111.76470588235294,
-"eps_g_prev": null,
-"eps_last": 0.02,
+"fetched": "2026-12-10",
 "rev_g": 16.294574236441967,
 "rev_g_prev": null,
 "rev_last": 820892000.0,
-"sector": "Real Estate",
-"industry": "REIT - Healthcare Facilities",
-"name": "Healthpeak Properties, Inc.",
-"next_earnings": "2027-02-01"
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
 },
 "DRI": {
 "fetched": "2026-12-09",
@@ -1855,15 +1848,14 @@
 "next_earnings": "2027-02-10"
 },
 "ULTA": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-10",
 "rev_g": 8.86533076035631,
 "rev_g_prev": null,
 "rev_last": 3035676000.0,
-"eps_g": 9.0,
-"sector": "Consumer Discretionary",
-"industry": "Specialty Retail",
-"name": "Ulta Beauty, Inc.",
-"next_earnings": "2027-03-11"
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
 },
 "UNP": {
 "fetched": "2026-12-09",
@@ -1910,15 +1902,14 @@
 "next_earnings": "2027-01-26"
 },
 "VEEV": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-10",
 "rev_g": 17.600474476004365,
 "rev_g_prev": null,
 "rev_last": 927963000.0,
-"eps_g": 28.9,
-"sector": "Health Care",
-"industry": "Health Information Services",
-"name": "Veeva Systems Inc.",
-"next_earnings": "2027-03-10"
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
 },
 "VLO": {
 "fetched": "2026-12-09",
@@ -2241,15 +2232,14 @@
 "next_earnings": "2027-02-01"
 },
 "PWR": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-10",
 "rev_g": 57.439845962894395,
 "rev_g_prev": null,
 "rev_last": 12014877000.0,
-"eps_g": 104.69999999999999,
-"sector": "Industrials",
-"industry": "Engineering & Construction",
-"name": "Quanta Services, Inc.",
-"next_earnings": "2027-02-18"
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
 },
 "SPGI": {
 "fetched": "2026-12-08",
@@ -2331,17 +2321,14 @@
 "next_earnings": "2027-02-04"
 },
 "SHW": {
-"fetched": "2026-12-03",
-"eps_g": 0.8955223880596956,
-"eps_g_prev": null,
-"eps_last": 3.38,
+"fetched": "2026-12-10",
 "rev_g": 7.892170740146582,
 "rev_g_prev": null,
 "rev_last": 6860000000.0,
-"sector": "Materials",
-"industry": "Specialty Chemicals",
-"name": "Sherwin-Williams Company (The)",
-"next_earnings": "2027-01-26"
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
 },
 "WEC": {
 "fetched": "2026-12-09",
@@ -2511,5 +2498,25 @@
 "industry": "Consulting Services",
 "name": "Verisk Analytics, Inc.",
 "next_earnings": "2027-02-17"
+},
+"CLX": {
+"fetched": "2026-12-10",
+"rev_g": 33.31000699790063,
+"rev_g_prev": null,
+"rev_last": 1905000000.0,
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
+},
+"NTAP": {
+"fetched": "2026-12-10",
+"rev_g": 29.890955740859525,
+"rev_g_prev": null,
+"rev_last": 2025000000.0,
+"sector": "",
+"industry": "",
+"name": null,
+"next_earnings": null
 }
 }
