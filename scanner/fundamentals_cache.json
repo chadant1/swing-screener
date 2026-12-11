@@ -460,10 +460,7 @@
 "next_earnings": "2027-02-04"
 },
 "COR": {
-"fetched": "2026-12-05",
-"eps_g": 254.85714285714286,
-"eps_g_prev": null,
-"eps_last": 2.71,
+"fetched": "2026-12-11",
 "rev_g": 5.072062800324687,
 "rev_g_prev": null,
 "rev_last": 84754837000.0,
@@ -473,7 +470,7 @@
 "next_earnings": "2027-02-03"
 },
 "COST": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-11",
 "rev_g": 11.104275964529458,
 "rev_g_prev": null,
 "rev_last": 95723000000.0,
@@ -481,7 +478,7 @@
 "sector": "Consumer Staples",
 "industry": "Discount Stores",
 "name": "Costco Wholesale Corporation",
-"next_earnings": "2026-12-10"
+"next_earnings": "2027-03-04"
 },
 "CPAY": {
 "fetched": "2026-12-09",
@@ -581,11 +578,11 @@
 "next_earnings": "2027-02-11"
 },
 "DG": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-11",
 "rev_g": 5.244750127636425,
 "rev_g_prev": null,
 "rev_last": 11290380000.0,
-"eps_g": 33.800000000000004,
+"eps_g": 16.0,
 "sector": "Consumer Staples",
 "industry": "Discount Stores",
 "name": "Dollar General Corporation",
@@ -760,13 +757,11 @@
 "next_earnings": "2027-02-23"
 },
 "ERIE": {
-"fetched": "2026-12-05",
-"eps_g": -0.571428571428572,
-"eps_g_prev": null,
-"eps_last": 3.48,
+"fetched": "2026-12-11",
 "rev_g": -1.2756148601654658,
 "rev_g_prev": null,
 "rev_last": 1287442000.0,
+"eps_g": -0.5,
 "sector": "Financials",
 "industry": "Insurance Brokers",
 "name": "Erie Indemnity Company",
@@ -1041,10 +1036,7 @@
 "next_earnings": "2027-02-04"
 },
 "INCY": {
-"fetched": "2026-12-05",
-"eps_g": -282.93838862559244,
-"eps_g_prev": null,
-"eps_last": -3.86,
+"fetched": "2026-12-11",
 "rev_g": 13.999033660814947,
 "rev_g_prev": null,
 "rev_last": 1557204000.0,
@@ -1098,13 +1090,11 @@
 "next_earnings": "2027-02-23"
 },
 "KHC": {
-"fetched": "2026-11-27",
-"eps_g": -11.538461538461538,
-"eps_g_prev": null,
-"eps_last": 0.46,
+"fetched": "2026-12-11",
 "rev_g": -1.9560686227352895,
 "rev_g_prev": null,
 "rev_last": 6115000000.0,
+"eps_g": -11.5,
 "sector": "Consumer Staples",
 "industry": "Packaged Foods",
 "name": "The Kraft Heinz Company",
@@ -1133,10 +1123,7 @@
 "next_earnings": "2027-02-09"
 },
 "KR": {
-"fetched": "2026-12-05",
-"eps_g": 15.384615384615385,
-"eps_g_prev": null,
-"eps_last": 1.05,
+"fetched": "2026-12-11",
 "rev_g": 2.006482027106659,
 "rev_g_prev": null,
 "rev_last": 34621000000.0,
@@ -1475,13 +1462,11 @@
 "next_earnings": "2026-12-18"
 },
 "PFE": {
-"fetched": "2026-12-05",
-"eps_g": -9.677419354838701,
-"eps_g_prev": null,
-"eps_last": 0.56,
+"fetched": "2026-12-11",
 "rev_g": -0.42632400624474603,
 "rev_g_prev": null,
 "rev_last": 16583000000.0,
+"eps_g": -8.4,
 "sector": "Health Care",
 "industry": "Drug Manufacturers - General",
 "name": "Pfizer, Inc.",
@@ -1999,13 +1984,11 @@
 "next_earnings": "2027-02-09"
 },
 "WM": {
-"fetched": "2026-12-05",
-"eps_g": 37.583892617449656,
-"eps_g_prev": null,
-"eps_last": 2.05,
+"fetched": "2026-12-11",
 "rev_g": 6.2548502250504425,
 "rev_g_prev": null,
 "rev_last": 6846000000.0,
+"eps_g": 36.0,
 "sector": "Industrials",
 "industry": "Waste Management",
 "name": "Waste Management, Inc.",
@@ -2518,5 +2501,60 @@
 "industry": "",
 "name": null,
 "next_earnings": null
+},
+"CMG": {
+"fetched": "2026-12-11",
+"rev_g": 9.646192837289458,
+"rev_g_prev": null,
+"rev_last": 3293162000.0,
+"eps_g": -11.1,
+"sector": "Consumer Discretionary",
+"industry": "Restaurants",
+"name": "Chipotle Mexican Grill, Inc.",
+"next_earnings": "2027-02-02"
+},
+"DUK": {
+"fetched": "2026-12-11",
+"rev_g": 21.257325519445924,
+"rev_g_prev": null,
+"rev_last": 9104000000.0,
+"eps_g": 10.100000000000001,
+"sector": "Utilities",
+"industry": "Utilities - Regulated Electric",
+"name": "Duke Energy Corporation (Holdin",
+"next_earnings": "2027-02-09"
+},
+"GD": {
+"fetched": "2026-12-11",
+"rev_g": 12.853490354071434,
+"rev_g_prev": null,
+"rev_last": 14566000000.0,
+"eps_g": 16.1,
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"name": "General Dynamics Corporation",
+"next_earnings": "2027-01-27"
+},
+"OKE": {
+"fetched": "2026-12-11",
+"rev_g": 44.255269863331016,
+"rev_g_prev": null,
+"rev_last": 12455000000.0,
+"eps_g": 43.8,
+"sector": "Energy",
+"industry": "Oil & Gas Midstream",
+"name": "ONEOK, Inc.",
+"next_earnings": "2027-02-22"
+},
+"RTX": {
+"fetched": "2026-12-11",
+"rev_g": 11.064151614912358,
+"rev_g_prev": null,
+"rev_last": 24965000000.0,
+"eps_g": 34.699999999999996,
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"name": "RTX Corporation",
+"next_earnings": "2027-01-26"
 }
 }
