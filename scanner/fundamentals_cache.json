@@ -2556,5 +2556,49 @@
 "industry": "Aerospace & Defense",
 "name": "RTX Corporation",
 "next_earnings": "2027-01-26"
+},
+"GDDY": {
+"fetched": "2026-12-12",
+"rev_g": 6.045996996759662,
+"rev_g_prev": null,
+"rev_last": 1341800000.0,
+"eps_g": 24.4,
+"sector": "Information Technology",
+"industry": "Software - Infrastructure",
+"name": "GoDaddy Inc.",
+"next_earnings": "2027-02-25"
+},
+"GE": {
+"fetched": "2026-12-12",
+"rev_g": 15.901814300960512,
+"rev_g_prev": null,
+"rev_last": 14118000000.0,
+"eps_g": 6.1,
+"sector": "Industrials",
+"industry": "Aerospace & Defense",
+"name": "GE Aerospace",
+"next_earnings": "2027-01-21"
+},
+"META": {
+"fetched": "2026-12-12",
+"rev_g": 25.62114258585219,
+"rev_g_prev": null,
+"rev_last": 63504000000.0,
+"eps_g": 264.0,
+"sector": "Communication Services",
+"industry": "Internet Content & Information",
+"name": "Meta Platforms, Inc.",
+"next_earnings": "2027-01-27"
+},
+"UAL": {
+"fetched": "2026-12-12",
+"rev_g": 17.717253966025552,
+"rev_g_prev": null,
+"rev_last": 16770000000.0,
+"eps_g": 8.4,
+"sector": "Industrials",
+"industry": "Airlines",
+"name": "United Airlines Holdings, Inc.",
+"next_earnings": "2027-01-26"
 }
 }
