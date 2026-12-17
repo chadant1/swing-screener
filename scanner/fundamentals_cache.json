@@ -461,7 +461,7 @@
 "next_earnings": "2027-02-04"
 },
 "COR": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-17",
 "rev_g": 5.072062800324687,
 "rev_g_prev": null,
 "rev_last": 84754837000.0,
@@ -579,7 +579,7 @@
 "next_earnings": "2027-02-11"
 },
 "DG": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-17",
 "rev_g": 5.244750127636425,
 "rev_g_prev": null,
 "rev_last": 11290380000.0,
@@ -1037,7 +1037,7 @@
 "next_earnings": "2027-02-04"
 },
 "INCY": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-17",
 "rev_g": 13.999033660814947,
 "rev_g_prev": null,
 "rev_last": 1557204000.0,
@@ -1124,7 +1124,7 @@
 "next_earnings": "2027-02-09"
 },
 "KR": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-17",
 "rev_g": 2.006482027106659,
 "rev_g_prev": null,
 "rev_last": 34621000000.0,
@@ -1397,7 +1397,7 @@
 "next_earnings": "2027-01-25"
 },
 "NXPI": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-17",
 "rev_g": 19.362041467304625,
 "rev_g_prev": null,
 "rev_last": 3742000000.0,
@@ -1900,7 +1900,7 @@
 "next_earnings": "2027-03-10"
 },
 "VLO": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-17",
 "rev_g": 40.47948227680541,
 "rev_g_prev": null,
 "rev_last": 47756000000.0,
@@ -2508,7 +2508,7 @@
 "next_earnings": null
 },
 "CMG": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-17",
 "rev_g": 9.646192837289458,
 "rev_g_prev": null,
 "rev_last": 3293162000.0,
@@ -2690,5 +2690,49 @@
 "industry": "REIT - Healthcare Facilities",
 "name": "Ventas, Inc.",
 "next_earnings": "2027-02-03"
+},
+"CCI": {
+"fetched": "2026-12-17",
+"rev_g": -7.182835820895522,
+"rev_g_prev": null,
+"rev_last": 995000000.0,
+"eps_g": -12.4,
+"sector": "Real Estate",
+"industry": "REIT - Specialty",
+"name": "Crown Castle Inc.",
+"next_earnings": "2027-02-03"
+},
+"CVNA": {
+"fetched": "2026-12-17",
+"rev_g": 43.939686835491976,
+"rev_g_prev": null,
+"rev_last": 7446000000.0,
+"eps_g": 91.4,
+"sector": "Consumer Discretionary",
+"industry": "Auto & Truck Dealerships",
+"name": "Carvana Co.",
+"next_earnings": "2027-02-17"
+},
+"KEYS": {
+"fetched": "2026-12-17",
+"rev_g": 36.53846153846153,
+"rev_g_prev": null,
+"rev_last": 1846000000.0,
+"eps_g": 112.20000000000002,
+"sector": "Information Technology",
+"industry": "Scientific & Technical Instruments",
+"name": "Keysight Technologies Inc.",
+"next_earnings": "2027-02-23"
+},
+"MDT": {
+"fetched": "2026-12-17",
+"rev_g": 13.732804849615295,
+"rev_g_prev": null,
+"rev_last": 9756000000.0,
+"eps_g": 103.89999999999999,
+"sector": "Health Care",
+"industry": "Medical Devices",
+"name": "Medtronic plc.",
+"next_earnings": "2027-02-23"
 }
 }
