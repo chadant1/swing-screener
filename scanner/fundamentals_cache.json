@@ -55,15 +55,17 @@
 "next_earnings": "2027-02-08"
 },
 "ACN": {
-"fetched": "2026-12-15",
+"fetched": "2026-12-18",
+"eps_g": 46.22222222222223,
+"eps_g_prev": null,
+"eps_last": 3.29,
 "rev_g": 6.153870197416951,
 "rev_g_prev": null,
 "rev_last": 18679111000.0,
-"eps_g": 40.8,
 "sector": "Information Technology",
 "industry": "Information Technology Services",
 "name": "Accenture plc",
-"next_earnings": "2026-12-17"
+"next_earnings": null
 },
 "ADP": {
 "fetched": "2026-12-15",
@@ -525,15 +527,17 @@
 "next_earnings": "2027-01-28"
 },
 "CTAS": {
-"fetched": "2026-12-15",
-"rev_g": 9.74000820634069,
+"fetched": "2026-12-18",
+"eps_g": 15.59633027522935,
+"eps_g_prev": null,
+"eps_last": 1.26,
+"rev_g": 8.90487214974067,
 "rev_g_prev": null,
-"rev_last": 2294736000.0,
-"eps_g": 12.3,
+"rev_last": 2905203000.0,
 "sector": "Industrials",
 "industry": "Specialty Business Services",
 "name": "Cintas Corporation",
-"next_earnings": "2026-12-17"
+"next_earnings": null
 },
 "CVX": {
 "fetched": "2026-12-16",
@@ -826,15 +830,17 @@
 "next_earnings": "2027-01-19"
 },
 "FDS": {
-"fetched": "2026-12-15",
+"fetched": "2026-12-18",
+"eps_g": -15.384615384615385,
+"eps_g_prev": null,
+"eps_last": 3.41,
 "rev_g": 6.3322058431800246,
 "rev_g_prev": null,
 "rev_last": 634698000.0,
-"eps_g": -21.2,
 "sector": "Financials",
 "industry": "Financial Data & Stock Exchanges",
 "name": "FactSet Research Systems Inc.",
-"next_earnings": "2026-12-17"
+"next_earnings": null
 },
 "FTV": {
 "fetched": "2026-12-15",
@@ -2563,11 +2569,13 @@
 "next_earnings": "2027-01-26"
 },
 "GDDY": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-18",
+"eps_g": 37.748344370860934,
+"eps_g_prev": null,
+"eps_last": 2.08,
 "rev_g": 6.045996996759662,
 "rev_g_prev": null,
 "rev_last": 1341800000.0,
-"eps_g": 24.4,
 "sector": "Information Technology",
 "industry": "Software - Infrastructure",
 "name": "GoDaddy Inc.",
@@ -2585,11 +2593,13 @@
 "next_earnings": "2027-01-21"
 },
 "META": {
-"fetched": "2026-12-12",
-"rev_g": 25.62114258585219,
+"fetched": "2026-12-18",
+"eps_g": 264.76266666666663,
+"eps_g_prev": null,
+"eps_last": 3.830008,
+"rev_g": 26.070410990983962,
 "rev_g_prev": null,
-"rev_last": 63504000000.0,
-"eps_g": 264.0,
+"rev_last": 64601000000.0,
 "sector": "Communication Services",
 "industry": "Internet Content & Information",
 "name": "Meta Platforms, Inc.",
