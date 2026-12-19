@@ -648,15 +648,17 @@
 "next_earnings": "2027-02-01"
 },
 "DRI": {
-"fetched": "2026-12-15",
+"fetched": "2026-12-19",
+"eps_g": -6.849315068493146,
+"eps_g_prev": null,
+"eps_last": 2.04,
 "rev_g": 5.110519919860742,
 "rev_g_prev": null,
 "rev_last": 3200300000.0,
-"eps_g": -9.5,
 "sector": "Consumer Discretionary",
 "industry": "Restaurants",
 "name": "Darden Restaurants, Inc.",
-"next_earnings": "2026-12-18"
+"next_earnings": null
 },
 "DXCM": {
 "fetched": "2026-11-27",
@@ -1021,11 +1023,13 @@
 "next_earnings": "2027-02-01"
 },
 "IEX": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-19",
+"eps_g": 14.705882352941178,
+"eps_g_prev": null,
+"eps_last": 1.95,
 "rev_g": 8.307727324456584,
 "rev_g_prev": null,
 "rev_last": 951700000.0,
-"eps_g": 12.8,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery",
 "name": "IDEX Corporation",
@@ -1294,11 +1298,13 @@
 "next_earnings": "2027-01-28"
 },
 "MPC": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-19",
+"eps_g": 489.57871396895786,
+"eps_g_prev": null,
+"eps_last": 26.59,
 "rev_g": 60.96986411560229,
 "rev_g_prev": null,
 "rev_last": 56032000000.0,
-"eps_g": 443.6,
 "sector": "Energy",
 "industry": "Oil & Gas Refining & Marketing",
 "name": "Marathon Petroleum Corporation",
@@ -1993,11 +1999,13 @@
 "next_earnings": "2027-02-09"
 },
 "WM": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-19",
+"eps_g": 37.583892617449656,
+"eps_g_prev": null,
+"eps_last": 2.05,
 "rev_g": 6.2548502250504425,
 "rev_g_prev": null,
 "rev_last": 6846000000.0,
-"eps_g": 36.0,
 "sector": "Industrials",
 "industry": "Waste Management",
 "name": "Waste Management, Inc.",
@@ -2104,15 +2112,17 @@
 "next_earnings": "2027-01-27"
 },
 "CCL": {
-"fetched": "2026-12-15",
+"fetched": "2026-12-19",
+"eps_g": 5.26315789473683,
+"eps_g_prev": null,
+"eps_last": 1.4,
 "rev_g": 3.4588495032503372,
 "rev_g_prev": null,
 "rev_last": 8435000000.0,
-"eps_g": 3.6999999999999997,
 "sector": "Consumer Discretionary",
 "industry": "Travel Services",
 "name": "Carnival Corporation Ltd.",
-"next_earnings": "2026-12-18"
+"next_earnings": null
 },
 "IFF": {
 "fetched": "2026-12-15",
@@ -2147,11 +2157,13 @@
 "next_earnings": "2027-02-04"
 },
 "TDY": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-19",
+"eps_g": 25.161290322580644,
+"eps_g_prev": null,
+"eps_last": 5.82,
 "rev_g": 9.44462487820721,
 "rev_g_prev": null,
 "rev_last": 1684900000.0,
-"eps_g": 23.599999999999998,
 "sector": "Information Technology",
 "industry": "Scientific & Technical Instruments",
 "name": "Teledyne Technologies Incorpora",
@@ -2180,11 +2192,13 @@
 "next_earnings": "2027-02-02"
 },
 "GNRC": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-19",
+"eps_g": 63.39285714285713,
+"eps_g_prev": null,
+"eps_last": 1.83,
 "rev_g": 16.19109922977728,
 "rev_g_prev": null,
 "rev_last": 1294779000.0,
-"eps_g": 65.10000000000001,
 "sector": "Industrials",
 "industry": "Specialty Industrial Machinery",
 "name": "Generac Holdlings Inc.",
@@ -2224,14 +2238,17 @@
 "next_earnings": "2027-02-01"
 },
 "PWR": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-19",
+"eps_g": 103.12499999999997,
+"eps_g_prev": null,
+"eps_last": 4.55,
 "rev_g": 57.439845962894395,
 "rev_g_prev": null,
 "rev_last": 12014877000.0,
-"sector": "",
-"industry": "",
-"name": null,
-"next_earnings": null
+"sector": "Industrials",
+"industry": "Engineering & Construction",
+"name": "Quanta Services, Inc.",
+"next_earnings": "2027-02-18"
 },
 "SPGI": {
 "fetched": "2026-12-16",
@@ -2471,11 +2488,13 @@
 "next_earnings": "2027-02-04"
 },
 "IBM": {
-"fetched": "2026-12-09",
-"rev_g": 4.733329251117507,
+"fetched": "2026-12-19",
+"eps_g": 24.999999999999986,
+"eps_g_prev": null,
+"eps_last": 2.3,
+"rev_g": 4.727205927377381,
 "rev_g_prev": null,
-"rev_last": 17104000000.0,
-"eps_g": 25.6,
+"rev_last": 17103000000.0,
 "sector": "Information Technology",
 "industry": "Information Technology Services",
 "name": "International Business Machines",
@@ -2504,14 +2523,17 @@
 "next_earnings": "2027-02-02"
 },
 "NTAP": {
-"fetched": "2026-12-10",
-"rev_g": 29.890955740859525,
+"fetched": "2026-12-19",
+"eps_g": 50.331125827814574,
+"eps_g_prev": null,
+"eps_last": 2.27,
+"rev_g": 34.89736070381232,
 "rev_g_prev": null,
-"rev_last": 2025000000.0,
-"sector": "",
-"industry": "",
-"name": null,
-"next_earnings": null
+"rev_last": 2300000000.0,
+"sector": "Information Technology",
+"industry": "Software - Infrastructure",
+"name": "NetApp, Inc.",
+"next_earnings": "2027-03-04"
 },
 "CMG": {
 "fetched": "2026-12-17",
@@ -2744,5 +2766,57 @@
 "industry": "Medical Devices",
 "name": "Medtronic plc.",
 "next_earnings": "2027-02-23"
+},
+"AMD": {
+"fetched": "2026-12-19",
+"eps_g": 94.66666666666667,
+"eps_g_prev": null,
+"eps_last": 1.46,
+"rev_g": 44.678780012978585,
+"rev_g_prev": null,
+"rev_last": 13377000000.0,
+"sector": "Information Technology",
+"industry": "Semiconductors",
+"name": "Advanced Micro Devices, Inc.",
+"next_earnings": "2027-02-02"
+},
+"AVGO": {
+"fetched": "2026-12-19",
+"eps_g": 85.05853481916564,
+"eps_g_prev": null,
+"eps_last": 3.22,
+"rev_g": 96.73605328892589,
+"rev_g_prev": null,
+"rev_last": 35442000000.0,
+"sector": "Information Technology",
+"industry": "Semiconductors",
+"name": "Broadcom Inc.",
+"next_earnings": "2027-03-03"
+},
+"SNPS": {
+"fetched": "2026-12-19",
+"eps_g": -64.85355648535565,
+"eps_g_prev": null,
+"eps_last": 0.84,
+"rev_g": 15.854332419751117,
+"rev_g_prev": null,
+"rev_last": 2612353000.0,
+"sector": "Information Technology",
+"industry": "Software - Infrastructure",
+"name": "Synopsys, Inc.",
+"next_earnings": "2027-02-24"
+},
+"VZ": {
+"fetched": "2026-12-19",
+"eps_g": 6.8376068376068435,
+"eps_g_prev": null,
+"eps_last": 1.25,
+"rev_g": 1.4547174832204843,
+"rev_g_prev": null,
+"rev_last": 34313000000.0,
+"sector": "Communication Services",
+"industry": "Telecom Services",
+"name": "Verizon Communications Inc.",
+"next_earnings": "2027-01-28"
 }
 }
