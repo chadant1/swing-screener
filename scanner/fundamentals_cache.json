@@ -238,7 +238,10 @@
 "next_earnings": "2027-02-17"
 },
 "BALL": {
-"fetched": "2026-12-15",
+"fetched": "2026-12-25",
+"eps_g": -130.5084745762712,
+"eps_g_prev": null,
+"eps_last": -0.36,
 "rev_g": 23.941994672980172,
 "rev_g_prev": null,
 "rev_last": 4188000000.0,
@@ -324,11 +327,13 @@
 "next_earnings": "2027-02-04"
 },
 "BLK": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-25",
+"eps_g": 25.386175201797567,
+"eps_g_prev": null,
+"eps_last": 10.570032,
 "rev_g": 19.096635427869106,
 "rev_g_prev": null,
 "rev_last": 7752000000.0,
-"eps_g": 25.4,
 "sector": "Financials",
 "industry": "Asset Management",
 "name": "BlackRock, Inc.",
@@ -741,7 +746,7 @@
 "next_earnings": "2027-02-01"
 },
 "DRI": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": -6.849315068493146,
 "eps_g_prev": null,
 "eps_last": 2.04,
@@ -751,7 +756,7 @@
 "sector": "Consumer Discretionary",
 "industry": "Restaurants",
 "name": "Darden Restaurants, Inc.",
-"next_earnings": null
+"next_earnings": "2027-03-25"
 },
 "DXCM": {
 "fetched": "2026-11-27",
@@ -1166,7 +1171,7 @@
 "next_earnings": "2027-02-01"
 },
 "IEX": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 14.705882352941178,
 "eps_g_prev": null,
 "eps_last": 1.95,
@@ -1426,11 +1431,13 @@
 "next_earnings": "2027-02-03"
 },
 "MDLZ": {
-"fetched": "2026-12-15",
-"rev_g": 10.94167408726625,
+"fetched": "2026-12-25",
+"eps_g": 78.94750692545075,
+"eps_g_prev": null,
+"eps_last": 1.019999,
+"rev_g": 2.2885878489326763,
 "rev_g_prev": null,
 "rev_last": 9967000000.0,
-"eps_g": 75.6,
 "sector": "Consumer Staples",
 "industry": "Confectioners",
 "name": "Mondelez International, Inc.",
@@ -1474,7 +1481,7 @@
 "next_earnings": "2027-01-28"
 },
 "MPC": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 489.57871396895786,
 "eps_g_prev": null,
 "eps_last": 26.59,
@@ -2279,7 +2286,7 @@
 "next_earnings": "2027-02-09"
 },
 "WM": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 37.583892617449656,
 "eps_g_prev": null,
 "eps_last": 2.05,
@@ -2289,7 +2296,7 @@
 "sector": "Industrials",
 "industry": "Waste Management",
 "name": "Waste Management, Inc.",
-"next_earnings": "2027-01-27"
+"next_earnings": "2027-02-03"
 },
 "WMT": {
 "fetched": "2026-12-16",
@@ -2407,7 +2414,7 @@
 "next_earnings": "2027-01-27"
 },
 "CCL": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 5.26315789473683,
 "eps_g_prev": null,
 "eps_last": 1.4,
@@ -2417,7 +2424,7 @@
 "sector": "Consumer Discretionary",
 "industry": "Travel Services",
 "name": "Carnival Corporation Ltd.",
-"next_earnings": null
+"next_earnings": "2027-03-29"
 },
 "IFF": {
 "fetched": "2026-12-15",
@@ -2454,7 +2461,7 @@
 "next_earnings": "2027-02-04"
 },
 "TDY": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 25.161290322580644,
 "eps_g_prev": null,
 "eps_last": 5.82,
@@ -2545,7 +2552,7 @@
 "next_earnings": "2027-02-01"
 },
 "PWR": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 103.12499999999997,
 "eps_g_prev": null,
 "eps_last": 4.55,
@@ -2819,7 +2826,7 @@
 "next_earnings": "2027-02-04"
 },
 "IBM": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 24.999999999999986,
 "eps_g_prev": null,
 "eps_last": 2.3,
@@ -2858,7 +2865,7 @@
 "next_earnings": "2027-02-02"
 },
 "NTAP": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 50.331125827814574,
 "eps_g_prev": null,
 "eps_last": 2.27,
@@ -3075,11 +3082,13 @@
 "next_earnings": "2027-02-11"
 },
 "VTR": {
-"fetched": "2026-12-15",
-"rev_g": 22.874315211101557,
+"fetched": "2026-12-25",
+"eps_g": -7.142857142857148,
+"eps_g_prev": null,
+"eps_last": 0.13,
+"rev_g": 23.02188857458314,
 "rev_g_prev": null,
-"rev_last": 1817665000.0,
-"eps_g": -1.0,
+"rev_last": 1831791000.0,
 "sector": "Real Estate",
 "industry": "REIT - Healthcare Facilities",
 "name": "Ventas, Inc.",
@@ -3149,7 +3158,7 @@
 "next_earnings": "2027-02-02"
 },
 "AVGO": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 85.05853481916564,
 "eps_g_prev": null,
 "eps_last": 3.22,
@@ -3175,7 +3184,7 @@
 "next_earnings": "2027-02-24"
 },
 "VZ": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "eps_g": 6.8376068376068435,
 "eps_g_prev": null,
 "eps_last": 1.25,
@@ -3277,5 +3286,18 @@
 "industry": "REIT - Residential",
 "name": "UDR, Inc.",
 "next_earnings": "2027-02-10"
+},
+"CMCSA": {
+"fetched": "2026-12-25",
+"eps_g": 7.777777777777772,
+"eps_g_prev": null,
+"eps_last": 0.97,
+"rev_g": -6.090133982947625,
+"rev_g_prev": null,
+"rev_last": 29298000000.0,
+"sector": "Communication Services",
+"industry": "Telecom Services",
+"name": "Comcast Corporation",
+"next_earnings": "2027-01-28"
 }
 }
